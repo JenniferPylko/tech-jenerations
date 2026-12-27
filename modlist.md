@@ -63,7 +63,6 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Blueprint`
 - `Bookshelf`
 - `Bridging Mod`
-- `BucketLib`
 - `Burnt + Additions`
 - `Burnt-Fighters`
 - `Burnt`
@@ -72,7 +71,6 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Concurrent Chunk Management Engine (NeoForge)`
 - `Cable Facades`
 - `Castle Shift`
-- `Ceramic Bucket`
 - `Cerulean`
 - `C: FMG and C: DG Compatibility`
 - `Chalk`
@@ -352,6 +350,7 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Medieval Buildings`
 - `Medieval Buildings [End Edition]`
 - `Medieval Buildings [Nether Edition]`
+- `MEGA Cells`
 - `Megalo's AIO - NeoForge Edition`
 - `Melody`
 - `MezzConfig`
@@ -544,13 +543,13 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Underground Bunkers`
 - `Unified Crops`
 - `Unkindled`
-- `Unlit Campfire`
 - `Unlocked Void Sea  - Aeronautics Addon`
 - `Vanilla Backport`
 - `Variants&Ventures`
 - `Veil`
 - `VeilGrade`
 - `Veil Bonk`
+- `Via Romana`
 - `Villager Clock Tower`
 - `Villages&Pillages`
 - `Visual Workbench`
@@ -561,7 +560,6 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Waystones: Sable (Create Aeronautics Addon)`
 - `What's That Slot?`
 - `WITS (What Is This Structure?)`
-- `Wooden Bucket`
 - `Woodworks`
 - `Worldgen Patches`
 - `WorldgenFeatureFix`
