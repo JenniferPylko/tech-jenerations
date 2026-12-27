@@ -3,7 +3,7 @@
 (() => {
 const { name_cleanup, banned_mods } = global.mods
 
-const { $ModernElements, $CompoundDefinition, $CompoundType, $MatterState, $Formula } = global.classes
+const { $ModernElements, $CompoundDefinition, $CompoundType, $MatterState, $Formula, $GuidesCommon } = global.classes
 
 for (const id of Object.keys(Platform.mods)) {
     if (typeof name_cleanup[id] !== "undefined") {
@@ -14,15 +14,14 @@ for (const id of Object.keys(Platform.mods)) {
     }
 }
 
-const $GuidesCommon = Java.loadClass("guideme.GuidesCommon")
-
 StartupEvents.registry("item", ($) => {
+    /*
     $.create("basic_mesh", "createsifter:mesh")
         .displayName("Basic Mesh")
         .parentModel("createsifter:block/meshes/mesh")
         .texture("mesh", "kubejs:item/example_item")
         .maxDamage(8)
-    
+    */
     $.create("guide")
         .unstackable()
         .displayName("Tech Jenerations Guide")
@@ -54,6 +53,10 @@ StartupEvents.registry("block", ($) => {
     custom_stone($.create("quartzite"))
     .parentModel("kubejs:block/granite")
     .mapColor("dirt")
+
+    $.create("temporal_teleporter")
+        .parentModel("kubejs:block/temporal_teleporter")
+        .mapColor("color_pink")
 })
 
 StartupEvents.registry("fluid", ($) => {
@@ -62,11 +65,32 @@ StartupEvents.registry("fluid", ($) => {
         .translucent()
         .displayName("Ammonium Chloride Solution")
         .tag("c:acidic")*/
+
+        $.create("fluix_solution", "thick")
+        .tint("#76008d")
+        .translucent()
+        .displayName("Fluix Solution")
+        .tag("c:acidic")
+        .type((type) => type
+            .motionScale(5)
+            .canConvertToSource(false)
+        )
 })
 
 BlockEvents.modification(($) => {
-    const $requiresTool = (selector) => $.modify(selector, (block) => block.setRequiresTool(true))
-    const $name = (selector, displayName) => $.modify(selector, (block) => block.setNameKey(displayName))
+    const $requiresTool = (selector) => {
+        try {
+            $.modify(selector, (block) => block.setRequiresTool(true))
+        } catch {
+            console.warn(`Couldn't overwrite name of ${id}`)
+        }}
+    const $name = (selector, displayName) => {
+        try {
+            $.modify(selector, (block) => block.setNameKey(displayName))
+        } catch {
+            console.warn(`Couldn't overwrite name of ${id}`)
+        }
+    }
 
     $requiresTool("#minecraft:logs")
     $requiresTool("#minecraft:planks")
@@ -95,7 +119,6 @@ BlockEvents.modification(($) => {
     $name("ecological:wild_beetroot", "Wild Beetroot")
     $name("ecological:wild_wheat", "Wild Wheat")
     $name("ecological:wild_potato", "Wild Potato")
-    $name("charcoal_pit:bloom", "Metallurgic Bloom")
     $name("megalosaio:aluminium_ore", "Bauxite Ore")
     $name("megalosaio:raw_aluminium", "Bauxite")
     $name("megalosaio:raw_aluminium_block", "Block of Bauxite")
@@ -117,18 +140,9 @@ BlockEvents.modification(($) => {
     $name("minecraft:stone_pressure_plate", "Slate Pressure Plate")
     $name("regions_unexlprode:mossy_stone", "Mossy Slate")
     $name("regions_unexplored:stone_grass_block", "Slate Grass Block")
-    $name("charcoal_pit:basalt", "Rift Basalt")
-    $name("charcoal_pit:basalt_bricks", "Rift Basalt Bricks")
-    $name("charcoal_pit:basalt_slab", "Rift Basalt Slab")
-    $name("charcoal_pit:basalt_stairs", "Rift Basalt Stairs")
-    $name("charcoal_pit:basalt_wall", "Rift Basalt Wall")
-    $name("charcoal_pit:basalt_polished", "Polished Rift Basalt")
-    $name("charcoal_pit:basalt_pillar", "Rift Basalt Pillar")
-    $name("charcoal_pit:barrel", "Fluid Barrel")
-    $name("charcoal_pit:chimney_brick", "Bloomery Chimney")
     $name("sub_expansion:stone_stalagmite", "Slate Stalagmite")
     $name("sub_expansion:stone_stalactite", "Slate Stalactite")
-    $name("northstar:jet_engine", "Epstein Drive")
+    //$name("northstar:jet_engine", "Epstein Drive")
 
     $.modify("minecraft:obsidian", (block) => block.setIsRandomlyTicking(true))
     $.modify("minecraft:crying_obsidian", (block) => block.setIsRandomlyTicking(true))
@@ -140,13 +154,19 @@ BlockEvents.modification(($) => {
     $.modify("betterend:neon_cactus", (block) => block.setIsRandomlyTicking(true))
     $.modify("betterend:pallidium_full", (block) => block.setIsRandomlyTicking(true))
     $.modify("astrological:pearlescent_selenite", (block) => block.setIsRandomlyTicking(true))
-    $.modify("northstar:venus_plume", (block) => block.setIsRandomlyTicking(true))
+    //$.modify("northstar:venus_plume", (block) => block.setIsRandomlyTicking(true))
 
     //$.modify("minecraft:dirt", (block) => Java.cast(block, "dev.latvian.mods.kubejs.block.custom.FallingBlockBuilder$KubeJSFallingBlock"))
 })
 
 ItemEvents.modification(($) => {
-    const $name = (id, name) => $.modify(id, (item) => item.setItemName(name))
+    const $name = (id, name) => {
+        try {
+            $.modify(id, (item) => item.setItemName(name))
+        } catch {
+            console.warn(`Couldn't overwrite name of ${id}`)
+        }
+    }
 
     $.modify("minecraft:stone_pickaxe", (item) => item.setMaxDamage(8))
     $.modify("survivalistessentials:crude_saw", (item) => item.setMaxDamage(12))
@@ -169,11 +189,14 @@ ItemEvents.modification(($) => {
     $name("tfmg:transistor_item", "Bipolar Junction Transistor")
     $name("modern_industrialization:transistor", "Field Effect Transistor")
     
-    $name("northstar:circuit", "Shielded Circuit")
-    $name("northstar:advanced_circuit", "SOI Shielded Circuit")
+    //$name("northstar:circuit", "Shielded Circuit")
+    //$name("northstar:advanced_circuit", "SOI Shielded Circuit")
 
     $name("deeperdarker:sculk_transmitter", "Sculk Radio")
     $name("create_deep_dark:sculk_flour", "Sculk Dust")
+
+    $name("tfmg:fireclay_ball", "Advanced Fire Clay Ball")
+    $name("tfmg:fireclay", "Advanced Fire Clay")
 
     $name("modern_industrialization:fire_clay_dust", "Refractory Compound")
     $name("modern_industrialization:fire_clay_brick", "Refractory Brick")
@@ -181,6 +204,8 @@ ItemEvents.modification(($) => {
     $name("create:cinder_flour", "Netherrack Dust")
 
     $name("tfmg:heavy_plate", "Steel Plate")
+
+    $name("minecraft:stone_pickaxe", "Flint Pickaxe")
 })
 
 StartupEvents.init(($) => {

@@ -1,13 +1,3 @@
-#─────────────────────────────────────────────────────────────────────────
-# Anywhere that uses IDs, such as blocks, biomes, dimensions, and structures, also supports:
-# • Tags (e.g. "#minecraft:is_underground")
-# • Comma-separated lists (e.g. "minecraft:desert,#minecraft:is_badlands")
-#     Applies the setting to all listed IDs. Can use tags, regular IDs, and negation interchangeably
-# • Negation (e.g. "!minecraft:jungle_leaves")
-#     Useful with lists/tags. Excludes the listed IDs from the setting
-#     i.e. "#minecraft:leaves,!minecraft:jungle_leaves" (all leaves EXCEPT jungle leaves)
-# Settings with "//v" will list elements vertically. Removing "//v" will list elements in one line
-#─────────────────────────────────────────────────────────────────────────
 [Dimensions]
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Applies an offset to the world's temperature across an entire dimension
@@ -19,7 +9,8 @@
 	"Dimension Temperature Offsets" = [
 	    ["minecraft:the_nether", 32, "f"],
 	    ["minecraft:the_end", -15, "f"],
-	    ["minecraft:overworld", -5, "c"]
+	    ["minecraft:overworld", -5, "c"],
+	    ["deepspace:space", -270, "c"]
 	]
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Defines the temperature of a dimension, overriding biome and elevation temperature
@@ -33,57 +24,59 @@
 [Biomes]
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Applies an offset to the temperature of a biome
-	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp], [...], etc]
+	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp, *freezingPoint], [...], etc]
 	# └── [* = optional]
 	# • biome_id: The ID of the biome (e.g. "minecraft:desert")
 	# • lowTemp: The temperature offset at midnight
 	# • highTemp: The temperature offset at noon
 	# • *units: The units of the temperature ("f", "c", or "mc"). Defaults to Minecraft units (mc))
 	# • *waterTemp: Offsets the temperature of water in the biome
+	# • *freezingPoint: Offsets the temperature at which water freezes in the biome
 	"Biome Temperature Offsets" = []
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Defines the temperature of a biome, overriding the biome's default temperature
-	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp], [...], etc]
+	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp, *freezingPoint], [...], etc]
 	# └── [* = optional]
 	# • biome_id: The ID of the biome (e.g. "minecraft:desert")
 	# • lowTemp: The temperature of the biome at midnight
 	# • highTemp: The temperature of the biome at noon
 	# • *units: The units of the temperature ("f", "c", or "mc"). Defaults to Minecraft units (mc))
 	# • *waterTemp: The temperature of water in the biome
+	# • *freezingPoint: The temperature at which water freezes in the biome
 	"Biome Temperatures" = [
 	    ["minecraft:plains", 59, 82, "F"],
 	    ["minecraft:soul_sand_valley", 53, 53, "F"],
 	    ["minecraft:old_growth_birch_forest", 58, 72, "F"],
 	    ["minecraft:river", 59, 82, "F"],
-	    ["minecraft:swamp", 72, 84, "F", -5],
+	    ["minecraft:swamp", 72, 84, "F", 78.0],
 	    ["minecraft:savanna", 70, 95, "F"],
 	    ["minecraft:savanna_plateau", 76, 98, "F"],
 	    ["minecraft:windswept_savanna", 67, 90, "F"],
 	    ["minecraft:taiga", 44, 62, "F"],
-	    ["minecraft:snowy_taiga", 8, 38, "F", -15],
+	    ["minecraft:snowy_taiga", 8, 38, "F", 22.0],
 	    ["minecraft:old_growth_pine_taiga", 48, 62, "F"],
 	    ["minecraft:old_growth_spruce_taiga", 48, 62, "F"],
 	    ["minecraft:desert", 48, 115, "F"],
 	    ["minecraft:stony_shore", 50, 64, "F"],
-	    ["minecraft:snowy_beach", 8, 38, "F", -15],
-	    ["minecraft:snowy_slopes", 24, 32, "F", -15],
+	    ["minecraft:snowy_beach", 8, 38, "F", 22.0],
+	    ["minecraft:snowy_slopes", 24, 32, "F", 26.0],
 	    ["minecraft:windswept_forest", 48, 66, "F"],
-	    ["minecraft:frozen_peaks", 15, 31, "F", -18],
-	    ["minecraft:warm_ocean", 67, 76, "F", 5],
-	    ["minecraft:frozen_ocean", 20, 31, "F", -20],
-	    ["minecraft:deep_frozen_ocean", 20, 31, "F", -20],
+	    ["minecraft:frozen_peaks", 15, 31, "F", 19.0],
+	    ["minecraft:warm_ocean", 67, 76, "F", 82.0],
+	    ["minecraft:frozen_ocean", 20, 31, "F", 19.0],
+	    ["minecraft:deep_frozen_ocean", 20, 31, "F", 19.0],
 	    ["minecraft:jungle", 76, 87, "F"],
 	    ["minecraft:bamboo_jungle", 76, 87, "F"],
-	    ["minecraft:badlands", 84, 120, "F", -5],
-	    ["minecraft:wooded_badlands", 80, 108, "F", -5],
-	    ["minecraft:eroded_badlands", 88, 120, "F", -5],
+	    ["minecraft:badlands", 84, 120, "F", 90.0],
+	    ["minecraft:wooded_badlands", 80, 108, "F", 90.0],
+	    ["minecraft:eroded_badlands", 88, 120, "F", 90.0],
 	    ["minecraft:deep_dark", 63, 63, "F"],
 	    ["minecraft:dripstone_caves", "disable"],
 	    ["biomesoplenty:bayou", 67, 78, "F"],
 	    ["biomesoplenty:bog", 62, 73, "F"],
 	    ["biomesoplenty:fir_clearing", 56, 68, "F"],
-	    ["biomesoplenty:marsh", 76, 87, "F", -5],
-	    ["biomesoplenty:wetland", 63, 74, "F", -8],
+	    ["biomesoplenty:marsh", 76, 87, "F", 78.0],
+	    ["biomesoplenty:wetland", 63, 74, "F", 74.0],
 	    ["biomesoplenty:field", 64, 85, "F"],
 	    ["biomesoplenty:ominous_woods", 65, 72, "F"],
 	    ["biomesoplenty:coniferous_forest", 44, 58, "F"],
@@ -114,7 +107,7 @@
 	    ["biomesoplenty:spider_nest", 75, 75, "F"],
 	    ["biomesoplenty:volcanic_plains", 82, 95, "F"],
 	    ["biomesoplenty:volcano", 94, 120, "F"],
-	    ["biomesoplenty:hot_springs", 40, 62, "F", 20],
+	    ["biomesoplenty:hot_springs", 40, 62, "F", 85.0],
 	    ["biomesoplenty:wooded_wasteland", 78, 95, "F"],
 	    ["biomeswevegone:allium_shrubland", 58, 74, "F"],
 	    ["biomeswevegone:jacaranda_jungle", 76, 87, "F"],
@@ -124,7 +117,7 @@
 	    ["biomeswevegone:atacama_outback", 60, 108, "F"],
 	    ["biomeswevegone:baobab_savanna", 70, 95, "F"],
 	    ["biomeswevegone:ironwood_gour", 69, 90, "F"],
-	    ["biomeswevegone:bayou", 67, 86, "F", -5],
+	    ["biomeswevegone:bayou", 67, 86, "F", 67.0],
 	    ["biomeswevegone:black_forest", 46, 70, "F"],
 	    ["biomeswevegone:cika_woods", 40, 67, "F"],
 	    ["biomeswevegone:canadian_shield", 38, 62, "F"],
@@ -133,11 +126,11 @@
 	    ["biomeswevegone:tropical_rainforest", 76, 87, "F"],
 	    ["biomeswevegone:weeping_witch_forest", 56, 73, "F"],
 	    ["biomeswevegone:zelkova_forest", 44, 61, "F"],
-	    ["biomeswevegone:maple_taiga", 15, 18, "C", -12],
+	    ["biomeswevegone:maple_taiga", 15, 18, "C", 5.0],
 	    ["biomeswevegone:pumpkin_valley", 57, 78, "F"],
 	    ["biomeswevegone:coniferous_forest", 44, 58, "F"],
-	    ["biomeswevegone:frosted_coniferous_forest", 8, 31, "F", -15],
-	    ["biomeswevegone:crimson_tundra", 8, 31, "F", -14],
+	    ["biomeswevegone:frosted_coniferous_forest", 8, 31, "F", 20.0],
+	    ["biomeswevegone:crimson_tundra", 8, 31, "F", 21.0],
 	    ["biomeswevegone:dacite_ridges", 40, 65, "F"],
 	    ["biomeswevegone:shore", 40, 65, "F"],
 	    ["biomeswevegone:cypress_swamplands", 68, 82, "F"],
@@ -147,19 +140,19 @@
 	    ["biomeswevegone:enchanted_tangle", 66, 82, "F"],
 	    ["biomeswevegone:firecracker_chaparral", 72, 105, "F"],
 	    ["biomeswevegone:fragment_jungle", 76, 87, "F"],
-	    ["biomeswevegone:frosted_taiga", 19, 48, "F", -18],
+	    ["biomeswevegone:frosted_taiga", 19, 48, "F", 27.0],
 	    ["biomeswevegone:howling_peaks", 15, 33, "F"],
 	    ["biomeswevegone:mojave_desert", 60, 105, "F"],
 	    ["biomeswevegone:overgrowth_woodlands", 62, 78, "F"],
-	    ["biomeswevegone:red_rock_valley", 84, 120, "F", -5],
+	    ["biomeswevegone:red_rock_valley", 84, 120, "F", 90.0],
 	    ["biomeswevegone:redwood_thicket", 52, 81, "F"],
-	    ["biomeswevegone:rugged_badlands", 72, 100, "F", -5],
-	    ["biomeswevegone:white_mangrove_marshes", 70, 86, "F", -5],
+	    ["biomeswevegone:rugged_badlands", 72, 100, "F", 90.0],
+	    ["biomeswevegone:white_mangrove_marshes", 70, 86, "F", 78.0],
 	    ["terralith:moonlight_valley", 57, 76, "F"],
 	    ["terralith:rocky_mountains", 45, 73, "F"],
 	    ["terralith:blooming_plateau", 49, 78, "F"],
 	    ["terralith:alpine_grove", 16, 53, "F"],
-	    ["terralith:yellowstone", 47, 68, "F", 27],
+	    ["terralith:yellowstone", 47, 68, "F", 96.0],
 	    ["terralith:forested_highlands", 43, 70, "F"],
 	    ["terralith:temperate_highlands", 54, 80, "F"],
 	    ["terralith:amethyst_rainforest", 69, 84, "F"],
@@ -188,7 +181,7 @@
 	    ["terralith:shield", 48, 68, "F"],
 	    ["terralith:shield_clearing", 28, 80, "F"],
 	    ["terralith:steppe", 44, 78, "F"],
-	    ["terralith:warped_mesa", 66, 84, "F", -5],
+	    ["terralith:warped_mesa", 66, 84, "F", 71.0],
 	    ["regions_unexplored:alpha_grove", 65, 85, "F"],
 	    ["regions_unexplored:arid_mountains", 85, 120, "F"],
 	    ["regions_unexplored:ashen_woodland", 70, 90, "F"],
@@ -325,7 +318,7 @@
 	# └── Format: [temperature, *units]
 	"Default Water Temperature" = [-10.0, "f"]
 	#─────────────────────────────────────────────────────────────────────────
-	# The maximum soak level a player can reach from rain alone (0.0 - 1.0)
+	# The maximum temperature effect of rain soaking on the player, in MC units
 	# Default: 0.2
 	# Range: 0.0 ~ Infinity
 	"Max Rain Soak" = 0.2
@@ -504,3 +497,27 @@
 		Autumn = [0.2, 0, -0.2]
 		Winter = [-0.4, -0.6, -0.4]
 		Spring = [-0.2, 0, 0.2]
+
+#─────────────────────────────────────────────────────────────────────────
+# Anywhere that uses IDs, such as blocks, biomes, dimensions, and structures, also supports:
+# • Tags (e.g. "#minecraft:is_underground")
+# • Comma-separated lists (e.g. "minecraft:desert,#minecraft:is_badlands")
+#     Applies the setting to all listed IDs. Can use tags, regular IDs, and negation interchangeably
+# • Negation (e.g. "!minecraft:jungle_leaves")
+#     Useful with lists/tags. Excludes the listed IDs from the setting
+#     i.e. "#minecraft:leaves,!minecraft:jungle_leaves" (all leaves EXCEPT jungle leaves)
+# Settings with "//v" will list elements vertically. Removing "//v" will list elements in one line
+#─────────────────────────────────────────────────────────────────────────
+[General]
+	#─────────────────────────────────────────────────────────────────────────//v
+	# The time of day when the world is at its hottest, in ticks
+	# └── 0 = sunrise, 6000 = noon, 12000 = sunset, 18000 = midnight
+	# Default: 6000
+	# Range: 0 ~ 24000
+	"Hottest Time" = 6000
+	#─────────────────────────────────────────────────────────────────────────//v
+	# The time of day when the world is at its coldest, in ticks
+	# └── 0 = sunrise, 6000 = noon, 12000 = sunset, 18000 = midnight
+	# Default: 18000
+	# Range: 0 ~ 24000
+	"Coldest Time" = 18000

@@ -18,15 +18,14 @@ const tags_common = ($) => {
     for (const category of Object.keys(unification)) {
         for (const material of Object.keys(unification[category])) {
             //console.log(`Adding unity tags for ${material} ${category}`)
-            $.add(`${category}`, unification[category][material])
+            $.add(`c:${category}`, unification[category][material])
             $.add(`c:${material}`, unification[category][material])
-            $.add(`${category}/${material}`, unification[category][material])
+            $.add(`c:${category}/${material}`, unification[category][material])
         }
     }
     let element
     for (let i = 1; i <= 118; ++i) {
         element = element_registry.get(i).getSymbol().toLowerCase().trim()
-        console.log(element)
         $.add("c:hidden_from_recipe_viewers", `chemicalscience:block_element_${element}`)
     }
 
@@ -99,7 +98,6 @@ const element_tags = ($, element_types) => {
     }
     for (const compound_type of compound_registry.getCompounds().values()) {
         for (const compound of compound_type) {
-            console.log(compound)
             chemicals.push(Java.cast($IChemicalObject, compound).getChemicalDefinition().getName().toLowerCase().trim().replaceAll(" ", "_"))
         }
     }
@@ -121,10 +119,10 @@ for (const [k, v] of Object.entries(manual_unification)) {
     manual_unification_functions[k] = ($) => utils.hide_all($, v)
 }
 */
-const $KnownTiers = Java.loadClass("dev.lukebemish.excavatedvariants.impl.KnownTiers")
+// const $KnownTiers = Java.loadClass("dev.lukebemish.excavatedvariants.impl.KnownTiers")
 ServerEvents.tags("fluid", ($) => {
     ///////////////////               LOAD BEARING CODE AHEAD                 ////////////////////
-    /*///////////////*/$KnownTiers.KNOWN_TIERS.remove(null) // haha sometimes /*////////////////*/
+    /*///////////////$KnownTiers.KNOWN_TIERS.remove(null) // haha sometimes /*////////////////*/
     ///////////// NO SERIOUSLY EXCAVATED VARIANTS COMPLETELY BREAKS WITHOUT THAT /////////////////
 
     utils.hide_all($, manual_unification.fluid)
@@ -139,11 +137,6 @@ ServerEvents.tags("fluid", ($) => {
 
 ServerEvents.tags("voltaic:gases", ($) => {
     console.log("amogus voltaic gas tag")
-    $.add("c:hidden_from_recipe_viewers", /.*/)
-})
-
-ServerEvents.tags("mekanism:chemical", ($) => {
-    console.log("amogus mekanism chemical tag")
     $.add("c:hidden_from_recipe_viewers", /.*/)
 })
 
@@ -167,11 +160,10 @@ ServerEvents.tags("item", ($) => {
     //manual_unification_functions["item"]($)
 
     $.add("c:hidden_from_recipe_viewers", [
-        "@appmek",
         "@excavated_variants",
+        "#burnt:fire",
+        "#burnt:active_fire",
         "createdieselgenerators:ethanol_bucket",
-        "charcoal_pit:ethanol_bucket",
-        "charcoal_pit:ethanol_bottle",
         "createaddition:bioethanol_bucket",
         "createchemistry:ethanol_bottle",
         "modern_industrialization:ethanol_bucket",
@@ -217,7 +209,9 @@ ServerEvents.tags("item", ($) => {
         "megacells:portable_experience_cell_64m",
         "megacells:portable_experience_cell_256m",
         "megacells:sky_osmium_block",
-        "remin:silver_gold_ore"
+        "remin:silver_gold_ore",
+        "create:blaze_burner",
+        "create:empty_blaze_burner"
     ])
 
     $.add("c:ingots", "remin:aluminium_ingot")
@@ -260,12 +254,6 @@ ServerEvents.tags("item", ($) => {
     $.remove("c:ingots/gold", "remin:rose_gold")
     $.add("c:ingots/rose_gold", "remin:rose_gold")
     $.add("c:coal_coke", "modern_industrialization:coke")
-    $.add("charcoal_pit:jei_fuels", "modern_industrialization:coke")
-    $.add("charcoal_pit:jei_fuels", "modern_industrialization:coke_block")
-    $.add("charcoal_pit:jei_fuels", "modern_industrialization:lignite_coal")
-    $.add("charcoal_pit:jei_fuels", "modern_industrialization:lignite_coal_block")
-    $.add("charcoal_pit:jei_fuels", "#minecraft:logs_that_burn")
-    $.add("charcoal_pit:jei_fuels", "#minecraft:saplings")
 
     $.add("c:crafting_shaft", "create:shaft")
     $.add("c:crafting_shaft", "createcasing:brass_shaft")
@@ -308,6 +296,9 @@ ServerEvents.tags("item", ($) => {
     $.add("c:em_coil_item", "modern_industrialization:cupronickel_coil")
     $.add("c:em_coil_item", "modern_industrialization:kanthal_coil")
     $.add("c:em_coil_item", "modern_industrialization:superconductor_coil")
+
+    $.remove("minecraft:stone_tool_materials", "#minecraft:stone_tool_materials")
+    $.add("minecraft:stone_tool_materials", "#survivalistessentials:flint_knappable")
 })
 
 ServerEvents.tags("block", ($) => {

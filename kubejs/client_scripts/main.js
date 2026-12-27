@@ -1,5 +1,5 @@
 ItemEvents.modifyTooltips(($) => {
-    $.add("hardcore_torches:fire_starter", Text.yellow("Long-press interact to ignite blocks"))
+    $.add("hardcore_torches:fire_starter", "Long-press interact to ignite blocks")
 })
 
 const black_fog_biomes = [

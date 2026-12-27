@@ -18,6 +18,7 @@
 	"Maximum number of organoids" = 40
 	"Maximum number of scents" = 30
 	"Mobs that will not be despawned by the system" = ["spore:proto", "spore:reconstructor", "spore:vanguard", "spore:reaper", "spore:gastgaber", "spore:specter", "spore:inf_construct", "spore:scamper", "spore:hivetumor"]
+	"Dissable despawn system?" = false
 
 [Compatibilities]
 	#Default true
@@ -85,6 +86,8 @@
 		"Minimum amount of kills to start the evolution" = 10
 		#Default 7
 		"Minimum amount of kills to start the hyper evolution" = 70
+		#Default 600
+		"Evolution Timer in seconds for hyper evolution" = 600
 
 	["Mob Evolutions and Infection System".Infections]
 		#Default true
@@ -94,6 +97,7 @@
 [Effects]
 	"Mobs that are immune to the mycelium infection" = ["minecraft:ghast", "minecraft:iron_golem", "minecraft:magma_cube", "minecraft:mooshroom", "minecraft:phantom", "minecraft:skeleton_horse", "minecraft:snow_golem", "minecraft:stray", "minecraft:wither", "minecraft:skeleton"]
 	"Mobs that are damaged by corrosion" = ["minecraft:iron_golem"]
+	"Should the effect overlays be active ?" = true
 
 	[Mobs."Infected Evoker"]
 		#Default 35
@@ -194,8 +198,8 @@
 		# Default: 60.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Inquisitor Max health" = 60.0
-		#Default 20
-		# Default: 20.0
+		#Default 15
+		# Default: 15.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Inquisitor Damage" = 20.0
 		#Default 7
@@ -204,15 +208,15 @@
 		"Sets Inquisitor Armor" = 7.0
 
 	[Mobs.Groberfub]
-		#Default 60
-		# Default: 85.0
+		#Default 75
+		# Default: 75.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Groberfub Max health" = 85.0
-		#Default 20
+		#Default 15
 		# Default: 15.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Groberfub Damage" = 15.0
-		#Default 7
+		#Default 8
 		# Default: 8.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Groberfub Armor" = 8.0
@@ -502,9 +506,9 @@
 		# Range: 0.0 ~ 1.7976931348623157E308
 		"Sets Hohlfresser Damage Cap , set to 0 to disable" = 50.0
 		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
-		"Sieger buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		"Hohlfresser buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
 		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
-		"Sieger debuffs" = ["minecraft:weakness|600|0", "minecraft:mining_fatigue|600|0", "spore:mycelium_ef|600|1"]
+		"Hohlfresser debuffs" = ["minecraft:weakness|600|0", "minecraft:mining_fatigue|600|0", "spore:mycelium_ef|600|1"]
 
 	[Mobs.Gazenbreacher]
 		#Default 350
@@ -550,9 +554,9 @@
 		# Range: 0.0 ~ 1.7976931348623157E308
 		"Sets Grakensenker Damage Cap , set to 0 to disable" = 100.0
 		#Default values: minecraft:strength|600|0, minecraft:conduit_power|600|0, minecraft:resistance|600|1
-		"Gazenbreacher buffs" = ["minecraft:strength|600|0", "minecraft:conduit_power|600|0", "minecraft:resistance|600|1"]
+		"Grakensenker buffs" = ["minecraft:strength|600|0", "minecraft:conduit_power|600|0", "minecraft:resistance|600|1"]
 		#Default values: minecraft:darkness|600|0, spore:mycelium|600|1, minecraft:mining_fatigue|600|0
-		"Gazenbreacher debuffs" = ["minecraft:darkness|600|0", "spore:mycelium_ef|600|1", "minecraft:mining_fatigue|600|0"]
+		"Grakensenker debuffs" = ["minecraft:darkness|600|0", "spore:mycelium_ef|600|1", "minecraft:mining_fatigue|600|0"]
 
 	[Mobs.Hindenburg]
 		#Default 400
@@ -599,11 +603,11 @@
 		# Default: 10.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Howitzer Ranged Damage" = 10.0
-		#Default values: minecraft:speed|600|0, minecraft:strength|600|0, minecraft:resistance|600|1
-		"Gazenbreacher buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
-		#Default values: minecraft:blindness|600|0, spore:mycelium|600|1, minecraft:slowness|600|1
-		"Gazenbreacher debuffs" = ["minecraft:blindness|600|0", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
 		"Mobs that may spawn out of its dropped bombs" = ["spore:inf_vindicator", "spore:busser", "spore:brute", "spore:knight", "spore:griefer", "spore:leaper", "spore:naiad", "spore:inf_evoker", "spore:mephitic", "spore:spitter", "spore:stalker", "spore:scavenger", "spore:bloater", "spore:braiomil"]
+		#Default values: minecraft:speed|600|0, minecraft:strength|600|0, minecraft:resistance|600|1
+		"Howitzer buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default values: minecraft:blindness|600|0, spore:mycelium|600|1, minecraft:slowness|600|1
+		"Howitzer debuffs" = ["minecraft:blindness|600|0", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
 
 	[Mobs.Brute]
 		#Default 70
@@ -672,6 +676,8 @@
 		"Sets Mound range at the age of 4" = 20.0
 		#Default true
 		"Should the mound spread foliage and infect blocks?" = true
+		#Default false
+		"Should mounds be moved to the surface when summoned by a scamper?" = false
 
 	[Mobs."Proto Hivemind"]
 		#Default 100
@@ -1420,6 +1426,58 @@
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Sets Gorgon Ranged Damage" = 2.0
 
+	[Mobs.Verfalldrache]
+		#Default 300
+		# Default: 300.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Max health" = 300.0
+		#Default 10
+		# Default: 10.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Damage" = 10.0
+		#Default 15
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Electrical Damage" = 15.0
+		#Default 5
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Sonic Damage" = 5.0
+		#Default 5
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Tar Damage" = 5.0
+		#Default 15
+		# Default: 15.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Armor" = 15.0
+		#Default 50
+		# Default: 50.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Verfalldrache Damage Cap , set to 0 to disable" = 50.0
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
+		"Verfalldrache buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Verfalldrache debuffs" = ["minecraft:weakness|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+
+	[Mobs.Hollenhound]
+		#Default 65
+		# Default: 65.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Max health" = 65.0
+		#Default 10
+		# Default: 10.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Damage" = 10.0
+		#Default 5
+		# Default: 5.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Ranged Damage" = 5.0
+		#Default 7
+		# Default: 7.0
+		# Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hollenhound Armor" = 7.0
+
 [Spawns]
 	#Default false
 	"Should mobs be also able to spawn in daytime?" = false
@@ -1908,3 +1966,11 @@
 	# Default: 15
 	# Range: > 1
 	"Acidic Assassin Damage" = 15
+	#Default 300
+	# Default: 300
+	# Range: > 1
+	"Toxic Terroriser Durability" = 300
+	#Default 5
+	# Default: 5
+	# Range: > 1
+	"Toxic Terroriser Damage" = 5

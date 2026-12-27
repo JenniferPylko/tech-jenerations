@@ -10,7 +10,6 @@
         if (!biome_registry || !feature_registry) {
             return
         }
-        console.log(`feature injector loading ${biome}`)
         const biome_loaded = biome_registry.get(biome)
         if (!biome_loaded) {
             console.log(`error loading biome ${biome}`)
@@ -184,7 +183,7 @@
             type: "minecraft:spring_feature",
             config: {
                 hole_count: 3,
-                requires_block_below: true,
+                requires_block_below: false,
                 rock_count: 1,
                 state: { Name: "minecraft:water" },
                 valid_blocks: ["minecraft:grass_block"]
@@ -235,7 +234,7 @@
         $.json("kubejs:worldgen/configured_feature/caldera_rock", configured_replace_blobs("minecraft:cobbled_deepslate", "northstar:volcanic_rock", 3))
         $.json("kubejs:worldgen/placed_feature/caldera_rock", placed_fill("kubejs:caldera_rock"))
 
-        $.json("kubejs:worldgen/configured_feature/caldera_basalt", configured_replace_single("minecraft:cobbled_deepslate", "charcoal_pit:basalt", 1))
+        $.json("kubejs:worldgen/configured_feature/caldera_basalt", configured_replace_single("minecraft:cobbled_deepslate", "minecraft:basalt", 1))
         $.json("kubejs:worldgen/placed_feature/caldera_basalt", {
             "feature": "kubejs:caldera_basalt",
             "placement": [
@@ -290,7 +289,7 @@
                     },
                     middle_layer_provider: {
                         type: "minecraft:simple_state_provider",
-                        state: { Name: "charcoal_pit:marble" }
+                        state: { Name: "minecraft:quartz_block" }
                     },
                     outer_layer_provider: {
                         type: "minecraft:simple_state_provider",
@@ -378,8 +377,9 @@
         build_feature($, "molten_cave_concrete", configured_replace_blobs("minecraft:orange_concrete", "deeperdarker:gloomy_sculk"),
             [features.count(27), features.count(74), features.in_square, features.count(74), features.height_range(-127, -40)])
 
-        build_feature($, "river_water", configured_replace_blobs("minecraft:air", "minecraft:water", 5),
-            [features.count(81), features.in_square, features.heightmap("OCEAN_FLOOR_WG"), features.biome])
+        //should be handled by streams reflowing
+        //build_feature($, "river_water", configured_replace_blobs("minecraft:air", "minecraft:water", 5),
+        //    [features.count(81), features.in_square, features.heightmap("OCEAN_FLOOR_WG"), features.biome])
 
         build_feature($, "loose_rocks", configured_replace_single("minecraft:air", "survivalistessentials:stone_loose_rock"),
             [features.count(1), features.in_square, features.heightmap("OCEAN_FLOOR_WG"), features.rarity(5)])
@@ -460,9 +460,10 @@
         inject_features("infinity_cave:sulfide_caves", ["kubejs:sulfide_cave_moss"], 8)
         inject_features("infinity_cave:molten_caves", ["kubejs:molten_cave_concrete"], 8)
 
-        for (const biome of biomes.rivers) {
-            inject_features(biome, ["kubejs:river_water"], 3)
-        }
+        // should be handled by streams reflowing
+        //for (const biome of biomes.rivers) {
+        //    inject_features(biome, ["kubejs:river_water"], 3)
+        //}
 
         const deep_cave_biomes = [
             "minecraft:deep_dark", "terralith:cave/mantle_caves", "infinity_cave:molten_caves", "terralith:cave/frostfire_caves",

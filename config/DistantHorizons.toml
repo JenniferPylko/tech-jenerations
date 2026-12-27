@@ -1,4 +1,4 @@
-_version = 4
+_version = 6
 
 [client]
 	#
@@ -10,6 +10,9 @@ _version = 4
 			# Enable Screen Space Ambient Occlusion
 			enableSsao = true
 			#
+			# Enabling Anti-Aliasing smooths edges and reduces flickering when moving.
+			enableAntiAliasing = true
+			#
 			# If true some vanilla graphics settings will be automatically changed 
 			# during DH setup to provide a better experience. 
 			#  
@@ -20,14 +23,19 @@ _version = 4
 			[client.advanced.graphics.quality]
 				#
 				# The radius of the mod's render distance. (measured in chunks)
+				# 
+				# Note: this is a best effort number. 
+				# The actual render distance may be above or below this number 
+				# depending on your other graphic settings.
 				lodChunkRenderDistanceRadius = 256
 				#
-				# This indicates how quickly LODs decrease in quality the further away they are. 
-				# Higher settings will render higher quality fake chunks farther away, 
+				# This indicates how far apart drops in LOD quality are. 
+				# 
+				# Higher settings will increase the distance between drops 
 				# but will increase memory and GPU usage.
 				horizontalQuality = "MEDIUM"
 				#
-				# What is the maximum detail LODs should be drawn at? 
+				# What is the maximum detail LODs can render at? 
 				# Higher settings will increase memory and GPU usage. 
 				# 
 				# CHUNK: render 1 LOD for each Chunk. 
@@ -36,8 +44,8 @@ _version = 4
 				# TWO_BLOCKS: render 64 LODs for each Chunk. 
 				# BLOCK: render 256 LODs for each Chunk (width of one block). 
 				# 
-				# Lowest Quality: CHUNK
-				# Highest Quality: BLOCK
+				# Fastest: CHUNK
+				# Fanciest: BLOCK
 				maxHorizontalResolution = "BLOCK"
 				#
 				# This indicates how well LODs will represent 
@@ -45,27 +53,38 @@ _version = 4
 				# Higher options will make the world more accurate, butwill increase memory and GPU usage. 
 				# 
 				# Lowest Quality: HEIGHT_MAP
-				# Highest Quality: EXTREME
+				# Highest Quality: PIXEL_ART
 				verticalQuality = "MEDIUM"
+				#
+				# If true DH will try to use the camera position when 
+				# determining LOD quality drop-off. 
+				# If false DH will use the player's position. 
+				#  
+				# Enabling helps free-cam mods render correctly. 
+				# Disabling helps multi-camera mods render correctly (ie Immersive Portals or camera mods).
+				useCameraPositionForQualityDropOff = true
+				#
+				# If true LOD quality will increase when the camera is zoomed in, 
+				# IE when using a spyglass or zoom mod. 
+				# 
+				# Only LODs visible through the camera view are affected. 
+				# 
+				# When zoomed in LODs will load to the same detail level 
+				# they would have if you were close to them.
+				increaseQualityWhenZoomedIn = true
+				#
+				# How many detail levels zooming in can increase LOD quality by. 
+				# Higher numbers allow stronger zooms to render crisper terrain, 
+				# but will increase memory and GPU usage while zoomed in. 
+				#  
+				# A vanilla spyglass needs 4 detail levels to reach its full quality.
+				maxZoomQualityIncrease = 4
 				#
 				# How should LOD transparency be handled. 
 				# 
 				# COMPLETE: LODs will render transparent. 
-				# FAKE: LODs will be opaque, but shaded to match the blocks underneath. 
 				# DISABLED: LODs will be opaque.
 				transparency = "COMPLETE"
-				#
-				# What blocks shouldn't be rendered as LODs? 
-				# 
-				# NONE: Represent all blocks in the LODs 
-				# NON_COLLIDING: Only represent solid blocks in the LODs (tall grass, torches, etc. won't count for a LOD's height)
-				blocksToIgnore = "NONE"
-				#
-				# Should the blocks underneath avoided blocks gain the color of the avoided block? 
-				# 
-				# True: a red flower will tint the grass below it red. 
-				# False: skipped blocks will not change color of surface below them.
-				tintWithAvoidedBlocks = true
 				#
 				# How should LODs be shaded? 
 				# 
@@ -79,8 +98,10 @@ _version = 4
 				# 
 				# AS_GRASS: all sides of dirt LOD's render using the top (green) color. 
 				# FADE_TO_DIRT: sides fade from grass to dirt. 
-				# AS_DIRT: sides render entirely as dirt.
-				grassSideRendering = "FADE_TO_DIRT"
+				# AS_DIRT: sides render entirely as dirt. 
+				# GRASS_TOP_BLOCK: the top block shows the grass side texture, the rest renders as dirt. 
+				#   Falls back to FADE_TO_DIRT on LODs wider than a block or where textures aren't drawn.
+				grassSideRendering = "GRASS_TOP_BLOCK"
 				#
 				# If true LODs will fade away as you get closer to them. 
 				# If false LODs will cut off abruptly at a set distance from the camera. 
@@ -94,9 +115,13 @@ _version = 4
 				# DOUBLE_PASS: Slowest, fades after both MC's opaque and transparent passes, provides the smoothest transition.
 				vanillaFadeMode = "DOUBLE_PASS"
 				#
-				# Should DH fade out before reaching the far clip plane? 
-				# This is helpful to prevent DH clouds from cutting off in the distance.
-				dhFadeFarClipPlane = true
+				# This is the same as vanilla Biome Blending settings for Lod area. 
+				#     Note: anything above '0' will slow down LOD loading time. 
+				# 
+				#     '0' equals to Vanilla Biome Blending of '1x1' or 'OFF', 
+				#     '1' equals to Vanilla Biome Blending of '3x3', 
+				#     '2' equals to Vanilla Biome Blending of '5x5'...
+				lodBiomeBlending = 3
 				#
 				# How bright LOD colors are. 
 				# 
@@ -111,25 +136,19 @@ _version = 4
 				# 1 = normal 
 				# 2 = very saturated
 				saturationMultiplier = "1.0"
-				#
-				# This is the same as vanilla Biome Blending settings for Lod area. 
-				#     Note that anything other than '0' will greatly effect Lod building time. 
-				# 
-				#     '0' equals to Vanilla Biome Blending of '1x1' or 'OFF', 
-				#     '1' equals to Vanilla Biome Blending of '3x3', 
-				#     '2' equals to Vanilla Biome Blending of '5x5'...
-				lodBiomeBlending = 1
 
 			[client.advanced.graphics.genericRendering]
 				#
-				# If true non terrain objects will be rendered in DH's terrain. 
-				# This includes beacon beams and clouds.
+				# If true non terrain objects will be rendered by DH. 
+				# i.e. beacon beams and clouds.
 				enableGenericRendering = true
 				#
 				# If true LOD beacon beams will be rendered.
 				enableBeaconRendering = true
 				#
-				# Sets the maximum height at which beacons will render.This will only affect new beacons coming into LOD render distance.Beacons currently visible in LOD chunks will not be affected.
+				# Sets the maximum height beacons will render up to. 
+				# 
+				# Requires a world re-load to take affect.
 				beaconRenderHeight = 6000
 				#
 				# If true LOD beacon beams will be rendered wider at extreme distances, 
@@ -138,14 +157,18 @@ _version = 4
 				expandDistantBeacons = true
 				#
 				# If true LOD clouds will be rendered.
-				enableCloudRendering = false
+				enableCloudRendering = true
+				#
+				# False = DH will render a single layer of clouds, like vanilla Minecraft. 
+				# True = DH will render 3 layers of clouds at different heights.
+				enableMultiLayerClouds = false
 				#
 				# A comma separated separated list of dimension resource locations where DH clouds will render.
 				# 
 				# Example: "minecraft:overworld,minecraft:the_end"
 				# 
-				# Changes will only be seen when the world is re-loaded.
-				dimensionEnabledCloudRenderingCsv = ""
+				# Changes require a world re-load.
+				dimensionEnabledCloudRenderingCsv = "minecraft:overworld"
 
 			[client.advanced.graphics.fog]
 				#
@@ -167,7 +190,7 @@ _version = 4
 				# 0.0: Fog starts at the player's position. 
 				# 1.0: Fog starts at the closest edge of the vanilla render distance. 
 				# 1.414: Fog starts at the corner of the vanilla render distance.
-				farFogStart = "0.4"
+				farFogStart = "0.9"
 				#
 				# Where should the far fog end? 
 				# 
@@ -196,7 +219,7 @@ _version = 4
 				farFogFalloff = "EXPONENTIAL_SQUARED"
 				#
 				# Used in conjunction with the Fog Falloff.
-				farFogDensity = "2.5"
+				farFogDensity = "50.0"
 
 				[client.advanced.graphics.fog.heightFog]
 					#
@@ -262,6 +285,86 @@ _version = 4
 					#
 					# What is the height fog's density?
 					heightFogDensity = "20.0"
+
+			[client.advanced.graphics.texture]
+				#
+				# If true nearby and zoomed-in LODs will render with their block's 
+				# actual texture instead of a single flat color. 
+				#  
+				# Only applies to high detail LODs where the texture is actually visible, 
+				# distant LODs always use flat colors. 
+				# Some shader packs nay not have an affect.
+				enableTexturedLods = true
+				#
+				# The highest detail level number that can render with block textures. 
+				# At higher detail levels each LOD covers multiple blocks, 
+				# which can essentially make textures smaller than a pixel and therefore invisible. 
+				#  
+				# Larger numbers texture more distant LODs 
+				# but increase memory usage.
+				maxTexturedLodDetailLevel = 2
+				#
+				# A comma separated list of block resource locations 
+				# that DH won't render textures on. 
+				# Partial matches/incomplete resource locations will also match. 
+				# 
+				# Example: "minecraft:grass_block,nylium" 
+				# 
+				# Changes require a restart.
+				blocksDontRenderTextureCsv = ""
+				#
+				# A comma separated list of block resource locations 
+				# that DH will render their sides using the bottom texture. 
+				# Partial matches/incomplete resource locations will also match. 
+				# 
+				# Example: "minecraft:grass_block,nylium" 
+				# 
+				# Changes require a restart.
+				blocksDontUseSideTextureCsv = "grass_block,mycelium,podzol,nylium,dirt_path,grass"
+				#
+				# A comma separated list of tag names 
+				# that DH will render their sides using the bottom texture. 
+				# 
+				# Example: "grass_blocks,nylium" 
+				# 
+				# Changes require a restart.
+				blockTagsDontUseSideTextureCsv = "grass_blocks,nylium"
+				#
+				# A comma separated list of block resource locations 
+				# that DH will use rasterization to determine 
+				# the face textures.
+				# 
+				# Can be used to fix issues with mods/blocks where
+				# a side uses just part of a modeled block's texture. 
+				# 
+				# Example: "minecraft:beacon" 
+				# 
+				# Changes require a restart.
+				blocksAlwaysRasterizeTextureCsv = "minecraft:beacon"
+
+			[client.advanced.graphics.model]
+				#
+				# If true nearby LODs will render blocks with their real shape 
+				# instead of full cubes. 
+				# If false all LODs render as full cubes. 
+				#  
+				# Only applies to the highest detail LODs.
+				enableBlockModels = true
+				#
+				# If true blocks without collision (plants, flowers) 
+				# also render with their block model. 
+				#  
+				# Turned off when LOD block models are turned off.
+				enableNonCollidingBlockModels = true
+				#
+				# A comma separated list of block resource locations 
+				# that DH won't render with their model. 
+				# Partial matches/incomplete resource locations will also match. 
+				# 
+				# Example: "minecraft:oak_fence,stairs" 
+				# 
+				# Changes require a restart.
+				blocksDontRenderModelCsv = ""
 
 			[client.advanced.graphics.noiseTexture]
 				#
@@ -357,8 +460,24 @@ _version = 4
 				waterSubSurfaceBlockReplacementCsv = "minecraft:kelp,minecraft:tall_seagrass,minecraft:seagrass"
 				#
 				# A comma separated list of block resource locations that will be removed 
-				# when on top of water.
+				# when on top of water. 
+				# Blocks drawn with their block model aren't removed.
 				waterSurfaceBlockReplacementCsv = "minecraft:lily_pad"
+				#
+				# Defines what blocks should be rendered as LODs. 
+				# 
+				# NONE: Include all blocks in the LODs 
+				# NON_COLLIDING: Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored) 
+				# 
+				# Blocks drawn with their block model aren't ignored, 
+				# plants drawn as models are set by enableNonCollidingBlockModels.
+				blocksToIgnore = "NON_COLLIDING"
+				#
+				# Should the blocks underneath avoided blocks gain the color of the avoided block? 
+				# 
+				# True: a red flower will tint the grass below it red. 
+				# False: skipped blocks will not change color of surface below them.
+				tintWithAvoidedBlocks = true
 
 			[client.advanced.graphics.experimental]
 				#
@@ -378,6 +497,8 @@ _version = 4
 				# A comma separated list of dimension resource locations where DH won't render. 
 				# 
 				# Example: "minecraft:the_nether,minecraft:the_end"
+				# For Minecraft 1.12.2 and older: 
+				# Open the F3 screen and copy the dimension_name:ID shown in yellow. Example: "overworld:0"
 				# 
 				# Note:
 				# Some DH settings will be disabled and/or changed to improve 
@@ -388,9 +509,9 @@ _version = 4
 				#  
 				# Options: 
 				# AUTO - changes based on the most likely API for that MC version 
-				# OPEN_GL - Default 
-				# BLAZE_3D - Only supported on MC 1.21.11
-				renderingApi = "AUTO"
+				# OPEN_GL - The Default for MC 1.21.11 and older (supports Iris shaders) 
+				# BLAZE_3D - The Default for MC 26.1.2 and newer (supports Vulkan)
+				renderingEngine = "AUTO"
 
 		[client.advanced.multiplayer]
 			#
@@ -405,7 +526,7 @@ _version = 4
 		[client.advanced.autoUpdater]
 			#
 			# Automatically check for updates on game launch?
-			enableAutoUpdater = false
+			enableAutoUpdater = true
 			#
 			# Should Distant Horizons silently, automatically download and install new versions? 
 			# This setting is force disabled on dedicated servers for stability reasons.
@@ -447,15 +568,16 @@ _version = 4
 			# If enabled the LODs will render as wireframe.
 			renderWireframe = false
 			#
-			# If true several keys can be used to toggle debug states. 
-			# F6 - enable/disable LOD rendering 
-			# F7 - enable/disable LOD only rendering 
-			# F8 - cycle through the different debug rendering modes
-			enableDebugKeybindings = false
-			#
 			# If true overlapping quads will be rendered as bright red for easy identification. 
 			# If false the quads will be rendered normally.
 			showOverlappingQuadErrors = false
+			#
+			# If true several keys can be used to toggle debug states. 
+			# F6 - enable/disable LOD rendering 
+			# F7 - enable/disable LOD only rendering 
+			# F8 - cycle through the different debug rendering modes 
+			# F3+U - also capture the LOD culling frustum (Shift+F3+U to release)
+			enableDebugKeybindings = false
 			#
 			# If true OpenGL Buffer garbage collection will be logged 
 			# this also includes the number of live buffers.
@@ -510,6 +632,15 @@ _version = 4
 				#            as it may break Minecraft's renderer when an exception is thrown.
 				glErrorHandlingMode = "IGNORE"
 
+			[client.advanced.debugging.positionFinderDebugging]
+				positionFinderEnable = false
+				positionFinderDetailLevel = 6
+				positionFinderXPos = 0
+				positionFinderZPos = 0
+				positionFinderMinBlockY = -64
+				positionFinderMaxBlockY = 125
+				positionFinderMarginPercent = "0.0"
+
 			[client.advanced.debugging.f3Screen]
 				#
 				# Shows the player's LOD position.
@@ -523,7 +654,7 @@ _version = 4
 				showThreadPools = true
 				#
 				# Shows info about the render thread tasks.
-				showRenderThreadTasks = false
+				showRenderThreadTasks = true
 				#
 				# Shows the combined memory use and array counts for all DH pooled objects.
 				showCombinedObjectPools = false
@@ -539,6 +670,9 @@ _version = 4
 				#
 				# Only show levels that DH is actively rendering.
 				onlyShowRenderingLevels = true
+				#
+				# Shows general information about the renderer.
+				showRendererInfo = true
 
 			[client.advanced.debugging.exampleConfigScreen]
 				boolTest = false
@@ -553,45 +687,97 @@ _version = 4
 				mapTest = "{}"
 				linkableTest = 420
 
-			[client.advanced.debugging.positionFinderDebugging]
-				positionFinderEnable = false
-				positionFinderDetailLevel = 6
-				positionFinderXPos = 0
-				positionFinderZPos = 0
-				positionFinderMinBlockY = -64
-				positionFinderMaxBlockY = 125
-				positionFinderMarginPercent = "0.0"
-
 	[common.worldGenerator]
 		#
-		# Should Distant Horizons slowly generate LODs 
-		#  outside the vanilla render distance? 
-		# Depending on the generator mode, this will import existing chunks 
-		# and/or generating missing chunks.
-		enableDistantGeneration = true
+		# Configuration for how Distant Horizons generates chunks outside the vanilla render distance. 
+		# This setting doesn't change how Minecraft generates chunks 
+		# or how Distant Horizons will convert chunks to LODs within your vanilla render distance. 
+		# 
+		# This setting may be overridden by the server when connected
+		# to a Distant Horizons supported server.
+		# 
+		# 
+		# SURFACE_THEN_CHUNKS 
+		# The rough surface (without features or structures, ie trees and villages) 
+		# will be generated first for the full lodChunkRenderDistance 
+		# then a second more accurate pass of LODs generation 
+		# will be performed according to generatorPlan. 
+		# 
+		# Recommended for both modded and vanilla worlds.
+		# 
+		# SURFACE_ONLY 
+		# Only the rough surface will be generated. 
+		# Chunk features like trees and villages won't be generated 
+		# unless you load them within your vanilla render distance. 
+		# 
+		# Recommended for computers that don't have 
+		# enough CPU power or RAM space to handle 
+		#  the chunk generator. 
+		# 
+		# CHUNKS_ONLY 
+		# Slower than either surface options, 
+		# but provides more accurate terrain by generating 
+		# chunks as set by the chunkGeneratorMode config. 
+		# 
+		# Recommended for custom worlds 
+		# where the surface generator would 
+		# generate incorrect terrain. 
+		# 
+		# DISABLED 
+		# No distant terrain will be generated. 
+		# LODs will only be created when you load chunks 
+		# in your vanilla render distance.
+		generatorPlan = "CHUNKS_ONLY"
 		#
-		# How detailed should LODs be generated outside the vanilla render distance? 
+		# How accurate should LODs be generated outside the vanilla render distance? 
 		# 
 		# PRE_EXISTING_ONLY 
-		# Only create LOD data for already generated chunks. 
-		# 
-		# 
-		# SURFACE 
-		# Generate the world surface, 
-		# this does NOT include trees, 
-		# or structures. 
+		# Only create LOD data based on already generated chunks. 
+		# For chunks not already generated LODs won't generate 
+		# within the lodChunkRenderDistance.
+		# Full accuracy.
 		# 
 		# FEATURES 
-		# Generate everything except structures. 
-		# WARNING: This may cause world generator bugs or instability when paired with certain world generator mods. 
+		# Generates everything within the lodChunkRenderDistance 
+		# but doesn't save any chunks to Minecraft's region files. 
+		# Structures and Features (ie villages, trees, etc) may generate 
+		# inaccurately, especially if they cross chunk borders. 
+		# Inaccurate structures/features can be fixed by traveling 
+		# to the problematic chunks. 
+		# 
+		# For already generated chunks PRE_EXISTING_ONLY accuracy is used. 
+		# 
+		# Note: This may cause world generator bugs when paired with 
+		# certain world generator mods or chunks generated in very old MInecraft versions. 
 		# 
 		# INTERNAL_SERVER 
-		# Ask the local server to generate/load each chunk. 
-		# This is the most compatible and will generate structures correctly, 
-		# but may cause server/simulation lag. 
-		# Note: unlike other modes this option DOES save generated chunks to 
-		# Minecraft's region files.
-		distantGeneratorMode = "INTERNAL_SERVER"
+		# Asks the local server to generate/load each chunk. 
+		# This is the most compatible, will save chunks to Minecraft's region files 
+		# and will always generate structures correctly; 
+		# but may cause server/simulation lag.
+		chunkGeneratorMode = "INTERNAL_SERVER"
+		#
+		# If the Minecraft server thread is taking too long 
+		# Distant Horizons will pause world gen to reduce server stuttering/lag.
+		limitIfServerUnhealthy = true
+		#
+		# If true and the player/camera is moving quickly 
+		# Distant Horizons will pause world gen to improve loading speed 
+		# and reduce CPU load.
+		pauseIfMovingQuickly = true
+		#
+		# If the SURFACE_THEN_CHUNKS generator plan is 
+		# in use, this percentage can be defined to reduce how far the 
+		# second high-quality generation pass will go 
+		# as a percentage of your total render distance: 
+		# -1.0 = Infinity
+		# 0.0 = 0%
+		# 0.5 = 50%
+		# 1.0 = 100%
+		# 2.0 = 200%
+		# 
+		# Does nothing on a dedicated server.
+		surfaceRegenMaxDistancePercent = "-1.0"
 		#
 		# How should distant generator progress be displayed? 
 		# 
@@ -599,7 +785,7 @@ _version = 4
 		# CHAT 
 		# LOG 
 		# DISABLED
-		showGenerationProgress = "LOG"
+		showGenerationProgress = "DISABLED"
 		#
 		# How often should the distant generator progress be displayed?
 		generationProgressDisplayIntervalInSeconds = 2
@@ -629,16 +815,19 @@ _version = 4
 
 	[common.lodBuilding]
 		#
-		# Enabling this will drastically increase chunk processing time
-		# and you may need to increase your CPU load to handle it.
+		# Enabling this will drastically speed up chunk processing time
+		# if you are CPU limited.
+		# Disabling it will drastically speed up chunk processing time
+		# if you are disk speed/IO limited.
 		# 
 		# Normally DH will attempt to skip creating LODs for chunks it's already seen
 		# and that haven't changed.
 		# 
-		# However sometimes that logic incorrectly prevents LODs from being updated.
-		# Disabling this check may fix issues where LODs aren't updated after
-		# blocks have been changed.
+		# Disabling this option can also fix a rare bug where
+		# modified chunks are skipped due to being too similar to
+		# their saved hash.
 		disableUnchangedChunkCheck = false
+		dataCompression = "Z_STD_BLOCK"
 		#
 		# How should block data be compressed when creating LOD data? 
 		# This setting will only affect new or updated LOD data, 
@@ -654,26 +843,35 @@ _version = 4
 		# Only visible block/biome changes are recorded in the database. 
 		# Hidden blocks (IE ores) are ignored.  
 		# Expected Compression Ratio: 0.7
-		worldCompression = "MERGE_SAME_BLOCKS"
-
-		[common.lodBuilding.experimental]
-			#
-			# When active DH will attempt to fill missing LOD data 
-			# with any data that is present in the tree, preventing holes when moving 
-			# when a N-sized generator (or server) is active. 
-			# 
-			# This is only used when N-sized world generation is available 
-			# and/or when on a server where [generateOnlyInHighestDetail] is false. 
-			# 
-			# Experimental:
-			# Enabling this option will increase CPU and harddrive use
-			# and may cause rendering bugs.
-			upsampleLowerDetailLodsToFillHoles = true
+		worldCompression = "VISUALLY_EQUAL"
+		#
+		# Requires a level restart to apply. 
+		# 
+		# Setting this to a less strict mode increases DB read/write
+		# speed at the cost of potential data loss/corruption if
+		# the computer looses power 
+		# (unexpected program shutdown should be safe for all options).
+		# 
+		# FULL 
+		# ACID - data will never be lost or corrupted 
+		# Slow 
+		# At max throughput: ~2k saves per sec, ~70% disk usage 
+		# 
+		# NORMAL 
+		# May not be durable - some data may be lost on power loss, but DB should be safe from corruption 
+		# Fast
+		# At max throughput: ~14k saves per sec, ~40% disk usage 
+		# 
+		# OFF 
+		# Not consistent - database may be corrupted during power loss 
+		# Very Fast
+		# At max throughput: ~16k saves per sec, ~6% disk usage
+		databaseSyncMode = "NORMAL"
 
 	[common.multiThreading]
 		#
 		# How many threads should be used by Distant Horizons?
-		numberOfThreads = 12
+		numberOfThreads = 13
 		#
 		# A value between 1.0 and 0.0 that represents the percentage 
 		# of time each thread can run before going idle. 
@@ -687,7 +885,7 @@ _version = 4
 		# 
 		# You probably don't need to change this unless you are also 
 		# running C2ME and are seeing thread starvation in either C2ME or DH.
-		threadPriority = 2
+		threadPriority = 5
 
 	[common.logging]
 		#
@@ -759,10 +957,22 @@ _version = 4
 			# to cause frame stuttering and/or other issues.
 			logGarbageCollectorWarning = true
 			#
-			# If enabled, a chat message will be displayed if the garbage 
+			# If enabled, a chat message will be displayed in chat if the garbage 
 			# collector Java is currently using is known 
 			# to cause frame stuttering and/or other issues.
 			showGarbageCollectorWarning = true
+			#
+			# If enabled, a message will be logged if explicit garbage collection 
+			# is disabled. 
+			# This is known to cause out-of-memory issues 
+			# and is better solved with a concurrent garbage collector.
+			logExplicitGcDisabledWarning = false
+			#
+			# If enabled, a message will be displayed in chat if explicit garbage collection 
+			# is disabled. 
+			# This is known to cause out-of-memory issues 
+			# and is better solved with a concurrent garbage collector.
+			showExplicitGcDisabledWarning = false
 
 [server]
 	#
@@ -773,7 +983,7 @@ _version = 4
 	# DO NOT CHANGE UNLESS YOU KNOW WHAT YOU'RE DOING.
 	# Autogenerated ID used to prevent multiple independent servers from accidentally
 	# writing over each other's LODs when the same serverKey is set on both.
-	serverId = 26303374
+	serverId = -1646856867
 	#
 	# Custom server key used which can be used to always reuse the same LOD data folder,
 	# for cases when the server doesn't have a static IP for some reason.
@@ -786,14 +996,9 @@ _version = 4
 	# If this value is empty, level key will be based on the server's seed hash.
 	levelKeyPrefix = ""
 	#
-	# When enabled, Distant Horizons will attempt to download missing LODs from the server.
-	# 
-	# Note: the server must have Distant Generation enabled for it to work.
-	enableServerGeneration = true
-	#
 	# How many LOD generation requests per second should a client send? 
 	# Also limits the number of client requests allowed to stay in the server's queue.
-	generationRequestRateLimit = 10
+	generationRequestRateLimit = 20
 	#
 	# Defines the distance allowed to generate around the player.
 	maxGenerationRequestDistance = 4096
@@ -802,14 +1007,14 @@ _version = 4
 	enableRealTimeUpdates = true
 	#
 	# Defines the distance the player will receive updates around.
-	realTimeUpdateDistanceRadiusInChunks = 128
+	realTimeUpdateDistanceRadiusInChunks = 256
 	#
 	# If true, clients will receive updated LODs when joining or loading new LODs.
 	synchronizeOnLoad = true
 	#
 	# How many LOD sync requests per second should a client send? 
 	# Also limits the amount of player's requests allowed to stay in the server's queue.
-	syncOnLoadRateLimit = 20
+	syncOnLoadRateLimit = 50
 	#
 	# Defines the distance allowed to be synchronized around the player. 
 	# Should be the same or larger than maxGenerationRequestDistance in most cases.
@@ -817,7 +1022,7 @@ _version = 4
 	#
 	# Maximum per-player speed for uploading LODs to the clients, in KB/s.
 	# Value of 0 disables the limit.
-	playerBandwidthLimit = 500
+	playerBandwidthLimit = 0
 	#
 	# Maximum global speed for uploading LODs to the clients, in KB/s.
 	# Value of 0 disables the limit.
@@ -827,10 +1032,7 @@ _version = 4
 	# If true, DH will automatically adjust transfer rate to minimize connection lag.
 	# If false, transfer speed will remain fixed.
 	enableAdaptiveTransferSpeed = true
-
-	[server.experimental]
-		#
-		# When enabled on the client, this allows loading lower detail levels as needed to speed up terrain generation.
-		# This must also be enabled on the server; otherwise, it will have no effect.
-		# For better performance when switching LOD detail levels, enabling [upsampleLowerDetailLodsToFillHoles] is recommended.
-		enableNSizedGeneration = true
+	#
+	# Send only the LODs that are already saved by the mod.
+	# Note: Generator Plan must be enabled to allow requests.
+	savedLodsOnly = false

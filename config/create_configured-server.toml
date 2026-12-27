@@ -2,9 +2,6 @@
 #Whether to enable collisions between trains. Improves server performance. (Ignored in Singleplayer)
 trainCollisions = false
 #.
-#Introduces a cache for items that cannot be used in filling recipes.
-cacheUnfillableItems = true
-#.
 #Allows players to lock train disassembly for individual trains. (Ignored in Singleplayer)
 lockTrainDisassembly = true
 #.
@@ -36,3 +33,6 @@ increaseMaxETATime = true
 	# Default: 1.25
 	# Range: 1.0 ~ 3.4028234663852886E38
 	fastAccelerationMultiplier = 1.25
+	#.
+	#Disable the fast top speed multiplier for trains that have narrow gauge bogeys.
+	slowNarrowGaugeTrains = true

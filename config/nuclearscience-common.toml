@@ -5,7 +5,7 @@
 	# Default: 120.0
 	# Range: 0.0 ~ 1.7976931348623157E308
 	radioisotopegenerator_voltage = 120.0
-	# Default: 0.3499999940395355
+	# Default: 0.05999999865889549
 	# Range: 0.0 ~ 1.7976931348623157E308
 	radioisotopegenerator_output_multiplier = 0.3499999940395355
 	# Default: 350000.0
@@ -98,3 +98,6 @@
 	# Default: 800
 	# Range: > 0
 	particle_survival_ticks = 800
+	# Default: 5.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	fission_reactor_meltdown_radiation_duration_real_days = 5.0

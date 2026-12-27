@@ -1,39 +1,176 @@
-#Disables certain types. Note that all these configs, like in any other mod, only hide stuff from tabs and disable their recipes
-[types]
+		[types.stone_type.ae2]
+			quartz = true
 
-		[types.cake.natures_spirit]
-			cheese_block = true
+		[types.stone_type.astrological]
+			jade = true
 
-		[types.cake.createaddition]
-			chocolate_cake = true
-			honey_cake = true
+		[types.stone_type.atmospheric]
+			ivory_travertine = true
+			peach_travertine = true
+			persimmon_travertine = true
+			saffron_travertine = true
+			dolerite = true
 
-		[types.wood_type.createdieselgenerators]
-			chip_wood = true
+		[types.stone_type.betterend]
+			azure_jadestone = true
+			sandy_jadestone = true
+			virid_jadestone = true
+			sulphuric_rock = true
+			flavolite = true
+			umbralith = true
+			violecite = true
 
-		[types.wood_type.natures_spirit]
-			redwood = true
-			sugi = true
-			wisteria = true
-			fir = true
-			willow = true
+		[types.stone_type.biomesoplenty]
+			black_sandstone = true
+			orange_sandstone = true
+			white_sandstone = true
+			brimstone = true
+
+		[types.stone_type.biomeswevegone]
+			white_sandstone = true
+			blue_sandstone = true
+			black_sandstone = true
+			purple_sandstone = true
+			pink_sandstone = true
+			windswept_sandstone = true
+			red_rock = true
+			white_dacite = true
+			dacite = true
+
+		[types.stone_type.burnt]
+			sooty_stone = true
+
+		[types.stone_type.chronodawn]
+			temporal_stone = true
+
+		[types.stone_type.create]
+			limestone = true
+			asurine = true
+			crimsite = true
+			ochrum = true
+			veridium = true
+			scoria = true
+			scorchia = true
+
+		[types.stone_type.darkerdepths]
+			aridrock = true
+			duskrock = true
+			darkslate = true
+			grimestone = true
+
+		[types.stone_type.deeperdarker]
+			sculk_stone = true
+			gloomslate = true
+
+		[types.stone_type.hybrid_aquatic]
+			schist = true
+			chimneystone = true
+
+		[types.stone_type.legendary_monsters]
+			cloud = true
+			enderstone = true
+
+		[types.stone_type.natures_spirit]
+			white_kaolin = true
+			light_gray_kaolin = true
+			gray_kaolin = true
+			black_kaolin = true
+			brown_kaolin = true
+			red_kaolin = true
+			orange_kaolin = true
+			yellow_kaolin = true
+			lime_kaolin = true
+			green_kaolin = true
+			cyan_kaolin = true
+			light_blue_kaolin = true
+			blue_kaolin = true
+			purple_kaolin = true
+			magenta_kaolin = true
+			pink_kaolin = true
+			pink_sandstone = true
+			white_chalk = true
+			light_gray_chalk = true
+			gray_chalk = true
+			black_chalk = true
+			brown_chalk = true
+			red_chalk = true
+			orange_chalk = true
+			yellow_chalk = true
+			lime_chalk = true
+			green_chalk = true
+			cyan_chalk = true
+			light_blue_chalk = true
+			blue_chalk = true
+			purple_chalk = true
+			magenta_chalk = true
+			pink_chalk = true
+			travertine = true
+			chert = true
+			kaolin = true
+
+		[types.stone_type.northstar]
+			mars_stone = true
+			moon_stone = true
+			venus_stone = true
+			mercury_stone = true
+
+		[types.stone_type.regions_unexplored]
+			argillite = true
+			chalk = true
+
+		[types.stone_type.remin]
+			feldspar = true
+
+		[types.stone_type.shroud]
+			sculk_stone = true
+
+		[types.stone_type.tfmg]
+			slag = true
+
+		[types.stone_type.immersiveengineering]
+			hempcrete = true
+			concrete = true
+
+		[types.mud_type.biomeswevegone]
+			pale_mud = true
+
+		[types.mud_type.deeperdarker]
+			sculk_grime = true
+
+		[types.wood_type.atmospheric]
+			rosewood = true
+			morado = true
+			yucca = true
 			aspen = true
-			maple = true
-			cypress = true
-			olive = true
-			joshua = true
-			ghaf = true
-			palo_verde = true
-			coconut = true
-			cedar = true
-			larch = true
-			mahogany = true
-			saxaul = true
+			laurel = true
+			kousa = true
+			grimwood = true
 
-		[types.wood_type.megalosaio]
-			black_ash = true
-			maple_sycamore = true
-			ebony = true
+		[types.wood_type.betterend]
+			dragon_tree = true
+			end_lotus = true
+			helix_tree = true
+			jellyshroom = true
+			lacugrove = true
+			lucernia = true
+			mossy_glowshroom = true
+			pythadendron = true
+			tenanea = true
+			umbrella_tree = true
+
+		[types.wood_type.betternether]
+			anchor_tree = true
+			gloomwood_dark = true
+			gloomwood = true
+			gloomwood_transition = true
+			mushroom_fir = true
+			nether_mushroom = true
+			nether_reed = true
+			nether_sakura = true
+			rubeus = true
+			stalagnate = true
+			wart = true
+			willow = true
 
 		[types.wood_type.biomesoplenty]
 			fir = true
@@ -77,6 +214,77 @@
 			witch_hazel = true
 			zelkova = true
 
+		[types.wood_type.blazingbamboo]
+			blazing_bamboo = true
+
+		[types.wood_type.burnt]
+			smoldering_bamboo = true
+
+		[types.wood_type.burnt_additions]
+			smoldering_soul = true
+			soul_tempered = true
+
+		[types.wood_type.chronodawn]
+			time_wood = true
+			dark_time_wood = true
+			ancient_time_wood = true
+
+		[types.wood_type.createdieselgenerators]
+			chip_wood = true
+
+		[types.wood_type.darkerdepths]
+			petrified = true
+
+		[types.wood_type.deeperdarker]
+			bloom = true
+			echo = true
+
+		[types.wood_type.environmental]
+			willow = true
+			pine = true
+			plum = true
+			wisteria = true
+
+		[types.wood_type.fishofthieves]
+			coconut = true
+
+		[types.wood_type.gardens_of_the_dead]
+			whistlecane = true
+			soulblight = true
+
+		[types.wood_type.hybrid_aquatic]
+			driftwood = true
+
+		[types.wood_type.megalosaio]
+			black_ash = true
+			maple_sycamore = true
+			ebony = true
+
+		[types.wood_type.natures_spirit]
+			redwood = true
+			sugi = true
+			wisteria = true
+			fir = true
+			willow = true
+			aspen = true
+			maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.wood_type.northstar]
+			wilter = true
+			argyre = true
+			coiler = true
+			calorian = true
+
 		[types.wood_type.regions_unexplored]
 			alpha = true
 			baobab = true
@@ -96,111 +304,70 @@
 			redwood = true
 			socotra = true
 			willow = true
+			wisteria = true
 			pink_bioshroom = true
 			yellow_bioshroom = true
 			blue_bioshroom = true
 			green_bioshroom = true
-			wisteria = true
-
-		[types.wood_type.undergarden]
-			smogstem = true
-			wigglewood = true
-			grongle = true
-
-		[types.wood_type.createpolymer]
-			rubber = true
-
-		[types.wood_type.fishofthieves]
-			coconut = true
-
-		[types.wood_type.blazingbamboo]
-			blazing_bamboo = true
-
-		[types.wood_type.chronodawn]
-			time_wood = true
-			dark_time_wood = true
-			ancient_time_wood = true
-
-		[types.wood_type.northstar]
-			wilter = true
-			argyre = true
-			coiler = true
-			calorian = true
-
-		[types.wood_type.environmental]
-			willow = true
-			pine = true
-			plum = true
-			wisteria = true
-
-		[types.wood_type.atmospheric]
-			rosewood = true
-			morado = true
-			yucca = true
-			aspen = true
-			laurel = true
-			kousa = true
-			grimwood = true
-
-		[types.wood_type.deeperdarker]
-			bloom = true
-			echo = true
-
-		[types.wood_type.betterend]
-			dragon_tree = true
-			end_lotus = true
-			helix_tree = true
-			jellyshroom = true
-			lacugrove = true
-			lucernia = true
-			mossy_glowshroom = true
-			pythadendron = true
-			tenanea = true
-			umbrella_tree = true
-
-		[types.wood_type.betternether]
-			anchor_tree = true
-			mushroom_fir = true
-			nether_mushroom = true
-			nether_reed = true
-			nether_sakura = true
-			rubeus = true
-			stalagnate = true
-			wart = true
-			willow = true
-
-		[types.wood_type.hybrid-aquatic]
-			driftwood = true
-
-		[types.wood_type.burnt]
-			smoldering_bamboo = true
-			burnt = true
-			smoldering = true
-			burnt_bamboo = true
-			ember = true
-			sooty_oak = true
-			sooty_dark_oak = true
-			sooty_spruce = true
-			sooty_birch = true
-			sooty_acacia = true
-			sooty_mangrove = true
-			sooty_cherry = true
-			sooty_jungle = true
-			blazing = true
-
-		[types.wood_type.darkerdepths]
-			petrified = true
-
-		[types.wood_type.spore]
-			rotten = true
 
 		[types.wood_type.shroud]
 			virelith = true
 			umber = true
 
-		[types.wood_type.gardens_of_the_dead]
-			whistlecane = true
-			soulblight = true
+		[types.wood_type.minecraft]
+			pale_oak = true
+			poplar = true
+
+		[types.leaves_type.atmospheric]
+			rosewood = true
+			morado = true
+			flowering_morado = true
+			yucca = true
+			aspen = true
+			green_aspen = true
+			laurel = true
+			dry_laurel = true
+			kousa = true
+			currant = true
+			grimwood = true
+
+		[types.leaves_type.betterend]
+			dragon_tree = true
+			lacugrove = true
+			lucernia = true
+			pythadendron = true
+			tenanea = true
+
+		[types.leaves_type.betternether]
+			anchor_tree = true
+			gloomwood_bleached = true
+			gloomwood = true
+			nether_sakura = true
+			rubeus = true
+			willow = true
+
+		[types.leaves_type.biomesoplenty]
+			null = true
+			origin = true
+			flowering_oak = true
+			cypress = true
+			snowblossom = true
+			rainbow_birch = true
+			fir = true
+			pine = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			redwood = true
+			mahogany = true
+			jacaranda = true
+			palm = true
+			willow = true
+			dead = true
+			magic = true
+			umbran = true
+			hellbark = true
+			empyreal = true
 
 		[types.leaves_type.biomeswevegone]
 			flowering_palo_verde = true
@@ -264,28 +431,53 @@
 			yellow_spruce = true
 			firecracker = true
 
-		[types.leaves_type.charcoal_pit]
-			douglas = true
-			amaranth = true
+		[types.leaves_type.chronodawn]
+			time_wood = true
+			dark_time_wood = true
+			ancient_time_wood = true
+
+		[types.leaves_type.deeperdarker]
+			echo = true
+
+		[types.leaves_type.environmental]
+			pink_wisteria = true
+			blue_wisteria = true
+			purple_wisteria = true
+			white_wisteria = true
+			hibiscus = true
+			willow = true
+			pine = true
+			plum = true
+			cheerful_plum = true
+			moody_plum = true
+			wisteria = true
+
+		[types.leaves_type.fishofthieves]
+			mango = true
+
+		[types.leaves_type.megalosaio]
+			black_ash = true
+			maple_sycamore = true
+			ebony = true
 
 		[types.leaves_type.natures_spirit]
 			frosty_redwood = true
 			redwood = true
 			sugi = true
 			wisteria = true
-			white_wisteria = true
-			part_white_wisteria = true
-			blue_wisteria = true
 			part_blue_wisteria = true
-			pink_wisteria = true
-			part_pink_wisteria = true
-			purple_wisteria = true
+			blue_wisteria = true
 			part_purple_wisteria = true
+			purple_wisteria = true
+			part_pink_wisteria = true
+			pink_wisteria = true
+			part_white_wisteria = true
+			white_wisteria = true
 			frosty_fir = true
 			fir = true
 			willow = true
-			aspen = true
 			yellow_aspen = true
+			aspen = true
 			red_maple = true
 			orange_maple = true
 			yellow_maple = true
@@ -296,37 +488,15 @@
 			palo_verde = true
 			coconut = true
 			cedar = true
+			frosty_larch = true
 			larch = true
 			mahogany = true
 			saxaul = true
 
-		[types.leaves_type.megalosaio]
-			black_ash = true
-			maple_sycamore = true
-			ebony = true
-
-		[types.leaves_type.biomesoplenty]
-			null = true
-			origin = true
-			flowering_oak = true
-			cypress = true
-			snowblossom = true
-			rainbow_birch = true
-			fir = true
-			pine = true
-			red_maple = true
-			orange_maple = true
-			yellow_maple = true
-			redwood = true
-			mahogany = true
-			jacaranda = true
-			palm = true
-			willow = true
-			dead = true
-			magic = true
-			umbran = true
-			hellbark = true
-			empyreal = true
+		[types.leaves_type.northstar]
+			wilter = true
+			argyre = true
+			coiler = true
 
 		[types.leaves_type.regions_unexplored]
 			alpha = true
@@ -354,7 +524,6 @@
 			red_maple = true
 			redwood = true
 			silver_birch = true
-			small_oak = true
 			socotra = true
 			white_magnolia = true
 			willow = true
@@ -362,553 +531,74 @@
 			lavender_wisteria = true
 			salmon_wisteria = true
 
-		[types.leaves_type.dynamictrees]
-			spruce = true
-			oak_undergrowth = true
-			oak = true
-			mangrove = true
-			jungle_undergrowth = true
-			jungle = true
-			flowering_azalea = true
-			dark_oak = true
-			cherry = true
-			birch = true
-			azalea = true
-			acacia = true
-
-		[types.leaves_type.dtbop]
-			yellow_maple = true
-			willow = true
-			umbran = true
-			spruce_undergrowth = true
-			spruce_twiglet = true
-			spruce_poplar = true
-			sparse_oak = true
-			sparse_acacia = true
-			snowblossom_twiglet = true
-			snowblossom = true
-			red_maple = true
-			redwood = true
-			rainbow_birch = true
-			poplar = true
-			pine = true
-			palm = true
-			orange_maple = true
-			oak_twiglet = true
-			mega_dark_oak = true
-			maple_twiglet = true
-			mangrove_twiglet = true
-			mahogany = true
-			magic_poplar = true
-			jungle_twiglet = true
-			jacaranda = true
-			hellbark_bush = true
-			hellbark = true
-			flowering_oak_undergrowth = true
-			flowering_oak = true
-			fir = true
-			dying = true
-			dark_poplar = true
-			dark_oak_twiglet = true
-			cypress_willow = true
-			cherry_twiglet = true
-			aspen = true
-			acacia_undergrowth = true
-			acacia_twiglet = true
-
-		[types.leaves_type.dtbwg]
-			zelkova = true
-			yucca = true
-			yellow_spruce = true
-			yellow_sakura = true
-			yellow_poplar = true
-			yellow_birch = true
-			witch_hazel = true
-			willow = true
-			white_sakura = true
-			white_mangrove = true
-			white_allium = true
-			tapered_oak = true
-			spirit = true
-			sparse_witch_hazel = true
-			sparse_willow = true
-			skyris = true
-			silver_maple = true
-			rose = true
-			ripe_orchard = true
-			red_spruce = true
-			red_maple = true
-			redwood = true
-			rainbow_eucalyptus = true
-			prairie_oak = true
-			poplar = true
-			pink_allium = true
-			pine = true
-			palo_verde = true
-			palm = true
-			orchard = true
-			orange_spruce = true
-			orange_birch = true
-			oak_twiglet = true
-			northern_spruce = true
-			mega_palm = true
-			maple = true
-			mahogany = true
-			jacaranda = true
-			ironwood = true
-			indigo_jacaranda = true
-			holly_berry = true
-			holly = true
-			green_enchanted = true
-			green_apple_skyris = true
-			flowering_spirit = true
-			flowering_skyris = true
-			flowering_palo_verde = true
-			flowering_orchard = true
-			flowering_jacaranda = true
-			flowering_ironwood = true
-			flowering_indigo_jacaranda = true
-			firecracker_twiglet = true
-			firecracker = true
-			fir = true
-			ebony = true
-			dark_oak_twiglet = true
-			cypress = true
-			cika = true
-			canopy_oak = true
-			canopy_dark_oak = true
-			brown_zelkova = true
-			blue_spruce = true
-			blue_enchanted = true
-			blooming_witch_hazel = true
-			baobab = true
-			aspen_twiglet = true
-			aspen = true
-			araucaria = true
-			ancient_silver_maple = true
-			ancient_oak = true
-			ancient_ebony = true
-			allium = true
-
-		[types.leaves_type.dtaddon_lib]
-			cypress = true
-			fir = true
-			poplar = true
-			palm = true
-
-		[types.leaves_type.dtterralith]
-			tall_dark_oak = true
-			spruce_twiglet = true
-			spruce_tall_conifer = true
-			spruce_sparse = true
-			spruce_short_conifer = true
-			spruce_round = true
-			spruce_poplar = true
-			spruce_moonlight = true
-			spruce_bush = true
-			oak_yellow_conifer = true
-			oak_twilight = true
-			oak_twiglet = true
-			oak_tall_conifer = true
-			oak_sparse = true
-			oak_scruffy_tall_conifer = true
-			oak_scruffy = true
-			oak_kapok = true
-			oak_conifer = true
-			mangrove_sparse = true
-			mangrove_scruffy = true
-			jungle_windswept = true
-			jungle_sparse = true
-			jungle_sakura = true
-			jungle_jacaranda = true
-			flowering_azalea_oasis = true
-			flowering_azalea_mangrove = true
-			flowering_azalea_mahogany = true
-			flowering_azalea_canopy = true
-			dark_oak_wide = true
-			dark_oak_sakura_bush = true
-			dark_oak_sakura = true
-			dark_oak_red_maple = true
-			dark_oak_red_conifer = true
-			dark_oak_red_azalea = true
-			dark_oak_orange_conifer = true
-			dark_oak_maple = true
-			dark_oak_jacaranda = true
-			dark_oak_canopy_mirage = true
-			dark_oak_canopy = true
-			dark_oak_blue_conifer = true
-			dark_oak_ancient_mirage = true
-			dark_oak_ancient = true
-			cherry_bush = true
-			birch_windswept = true
-			birch_twilight = true
-			birch_sparse = true
-			birch_short_conifer = true
-			birch_scruffy_conifer = true
-			birch_scruffy = true
-			birch_poplar = true
-			birch_conifer = true
-			azalea_oasis = true
-			azalea_mangrove = true
-			azalea_mahogany = true
-			azalea_ebony = true
-			azalea_canopy = true
-			azalea_bush = true
-			acacia_windswept = true
-			acacia_twiglet = true
-			acacia_sparse = true
-			acacia_poplar = true
-			acacia_kapok = true
-			acacia_deciduous = true
-			acacia_conifer = true
-			acacia_bush = true
-			acacia_amethyst = true
-
-		[types.leaves_type.undergarden]
-			smogstem = true
-			wigglewood = true
-			grongle = true
-
-		[types.leaves_type.createpolymer]
-			rubber = true
-
-		[types.leaves_type.fishofthieves]
-			mango = true
-
-		[types.leaves_type.chronodawn]
-			time_wood = true
-			dark_time_wood = true
-			ancient_time_wood = true
-
-		[types.leaves_type.northstar]
-			wilter = true
-			argyre = true
-			coiler = true
-
-		[types.leaves_type.environmental]
-			hibiscus = true
-			willow = true
-			pine = true
-			plum = true
-			cheerful_plum = true
-			moody_plum = true
-			wisteria = true
-			pink_wisteria = true
-			blue_wisteria = true
-			purple_wisteria = true
-			white_wisteria = true
-
-		[types.leaves_type.atmospheric]
-			rosewood = true
-			morado = true
-			flowering_morado = true
-			yucca = true
-			aspen = true
-			green_aspen = true
-			laurel = true
-			dry_laurel = true
-			kousa = true
-			currant = true
-			grimwood = true
-
-		[types.leaves_type.deeperdarker]
-			echo = true
-
-		[types.leaves_type.betterend]
-			dragon_tree = true
-			lacugrove = true
-			lucernia = true
-			pythadendron = true
-			tenanea = true
-
-		[types.leaves_type.betternether]
-			anchor_tree = true
-			nether_sakura = true
-			rubeus = true
-			willow = true
-
-		[types.leaves_type.dtnatures_spirit]
-			yellow_maple = true
-			wisteria = true
-			willow = true
-			white_wisteria = true
-			sugi = true
-			saxaul = true
-			red_maple = true
-			redwood = true
-			purple_wisteria = true
-			pink_wisteria = true
-			part_white_wisteria = true
-			part_purple_wisteria = true
-			part_pink_wisteria = true
-			part_blue_wisteria = true
-			palo_verde = true
-			orange_maple = true
-			olive = true
-			mahogany = true
-			larch = true
-			joshua = true
-			ghaf = true
-			frosty_redwood = true
-			frosty_fir = true
-			fir = true
-			cypress = true
-			coconut = true
-			cedar = true
-			blue_wisteria = true
-			aspen = true
-
-		[types.leaves_type.dtru]
-			willow = true
-			white_magnolia = true
-			twisting_birch = true
-			spruce_twiglet = true
-			socotra = true
-			silver_birch = true
-			reef_jungle = true
-			red_maple = true
-			redwood = true
-			pink_magnolia = true
-			pine_twiglet = true
-			pine = true
-			palm = true
-			orange_maple = true
-			oak_twiglet = true
-			oak_poplar = true
-			mauve = true
-			maple = true
-			magnolia = true
-			larch = true
-			kapok = true
-			joshua = true
-			golden_larch = true
-			flowering_undergrowth = true
-			flowering = true
-			eucalyptus = true
-			enchanted_birch = true
-			dead_pine = true
-			dead = true
-			cypress = true
-			cobalt = true
-			brimwood = true
-			blue_magnolia = true
-			blackwood = true
-			baobab = true
-			bamboo = true
-			ashen_pine = true
-			ashen = true
-			acacia_twiglet = true
-
-		[types.leaves_type.burnt]
-			burnt = true
-			smoldering = true
-			smoldering_oak = true
-			smoldering_dark_oak = true
-			smoldering_spruce = true
-			smoldering_birch = true
-			smoldering_jungle = true
-			smoldering_mangrove = true
-			smoldering_cherry = true
-			smoldering_acacia = true
-			blast = true
-
 		[types.leaves_type.shroud]
 			virelith = true
 			umber = true
 
-		[types.stone_type.natures_spirit]
-			white_kaolin = true
-			light_gray_kaolin = true
-			gray_kaolin = true
-			black_kaolin = true
-			brown_kaolin = true
-			red_kaolin = true
-			orange_kaolin = true
-			yellow_kaolin = true
-			lime_kaolin = true
-			green_kaolin = true
-			cyan_kaolin = true
-			light_blue_kaolin = true
-			blue_kaolin = true
-			purple_kaolin = true
-			magenta_kaolin = true
-			pink_kaolin = true
-			pink_sandstone = true
-			white_chalk = true
-			light_gray_chalk = true
-			gray_chalk = true
-			black_chalk = true
-			brown_chalk = true
-			red_chalk = true
-			orange_chalk = true
-			yellow_chalk = true
-			lime_chalk = true
-			green_chalk = true
-			cyan_chalk = true
-			light_blue_chalk = true
-			blue_chalk = true
-			purple_chalk = true
-			magenta_chalk = true
-			pink_chalk = true
-			travertine = true
-			chert = true
-			kaolin = true
+		[types.leaves_type.minecraft]
+			pale_oak = true
+			red_poplar = true
+			orange_poplar = true
+			yellow_poplar = true
 
-		[types.stone_type.atmospheric]
-			ivory_travertine = true
-			peach_travertine = true
-			persimmon_travertine = true
-			saffron_travertine = true
-			dolerite = true
+		[entries.stone_type.create]
+			small_brick_wall = true
+			table_cloth = true
+			cut_wall = true
+			small_bricks = true
+			ladder = true
+			scaffolding = true
+			encased_shaft = true
+			belt_funnel = true
+			cut = true
+			polished_cut = true
+			small_brick_slab = true
+			layered = true
+			cut_brick_wall = true
+			pillar = true
+			cut_stairs = true
+			cut_brick_stairs = true
+			alloy = true
+			encased_large_cogwheel = true
+			door = true
+			cut_brick_slab = true
+			polished_cut_slab = true
+			small_brick_stairs = true
+			cut_bricks = true
+			polished_cut_stairs = true
+			encased_cogwheel = true
+			polished_cut_wall = true
+			bars = true
+			cut_slab = true
+			funnel = true
+			casing = true
 
-		[types.stone_type.biomeswevegone]
-			white_sandstone = true
-			blue_sandstone = true
-			black_sandstone = true
-			purple_sandstone = true
-			pink_sandstone = true
-			windswept_sandstone = true
-			red_rock = true
-			dacite = true
-
-		[types.stone_type.betterend]
-			azure_jadestone = true
-			sandy_jadestone = true
-			virid_jadestone = true
-			sulphuric_rock = true
-			flavolite = true
-			umbralith = true
-			violecite = true
-
-		[types.stone_type.create]
-			limestone = true
-			asurine = true
-			crimsite = true
-			ochrum = true
-			veridium = true
-			scoria = true
-			scorchia = true
-
-		[types.stone_type.regions_unexplored]
-			argillite = true
-			chalk = true
-
-		[types.stone_type.biomesoplenty]
-			black_sandstone = true
-			orange_sandstone = true
-			white_sandstone = true
-			brimstone = true
-
-		[types.stone_type.charcoal_pit]
-			basalt = true
-			marble = true
-
-		[types.stone_type.blazingbamboo]
-			blazing_stone = true
-
-		[types.stone_type.astrological]
-			jade = true
-
-		[types.stone_type.remin]
-			feldspar = true
-
-		[types.stone_type.undergarden]
-			depthrock = true
-			shiverstone = true
-			dreadrock = true
-			tremblecrust = true
-
-		[types.stone_type.northstar]
-			mars_stone = true
-			moon_stone = true
-			venus_stone = true
-			mercury_stone = true
-
-		[types.stone_type.deeperdarker]
-			sculk_stone = true
-			gloomslate = true
-
-		[types.stone_type.dndecor]
-			cut_stone = true
-
-		[types.stone_type.burnt]
-			sooty_stone = true
-
-		[types.stone_type.spore]
-			infested_stone = true
-
-		[types.stone_type.darkerdepths]
-			aridrock = true
-			duskrock = true
-			darkslate = true
-			grimestone = true
-
-		[types.stone_type.chronodawn]
-			temporal_stone = true
-
-		[types.stone_type.pneumaticcraft]
-			reinforced_stone = true
-			compressed_stone = true
-
-		[types.stone_type.shroud]
-			sculk_stone = true
-
-		[types.stone_type.legendary_monsters]
-			enderstone = true
-
-		[types.mud_type.deeperdarker]
-			sculk_grime = true
-
-		[types.mud_type.biomeswevegone]
-			pale_mud = true
-
-#Disables specific entries
-[entries]
+		[entries.stone_type.waystones]
+			waystone = true
 
 		[entries.wood_type.create]
 			window_pane = true
 			window = true
 
-		[entries.wood_type.copperagebackport]
-			shelf = true
+		[entries.wood_type.regions_unexplored]
+			branch = true
 
 		[entries.wood_type.woodworks]
 			bookshelf = true
 			chiseled_bookshelf = true
 			boards = true
 			chest = true
+			trapped_closet = true
+			closet = true
 			ladder = true
 			beehive = true
 			trapped_chest = true
 
-		[entries.wood_type.regions_unexplored]
-			branch = true
-
-		[entries.leaves_type.woodworks]
-			leaf_pile = true
+		[entries.wood_type.vanillabackport]
+			shelf = true
 
 		[entries.leaves_type.regions_unexplored]
 			shrub = true
 
-		[entries.stone_type.create]
-			small_brick_wall = true
-			cut_wall = true
-			small_bricks = true
-			cut_brick_slab = true
-			polished_cut_slab = true
-			small_brick_stairs = true
-			cut_bricks = true
-			cut = true
-			polished_cut = true
-			small_brick_slab = true
-			layered = true
-			polished_cut_stairs = true
-			cut_brick_wall = true
-			pillar = true
-			cut_stairs = true
-			cut_brick_stairs = true
-			polished_cut_wall = true
-			cut_slab = true
-
-		[entries.stone_type.waystones]
-			waystone = true
+		[entries.leaves_type.woodworks]
+			leaf_pile = true

@@ -1,7 +1,7 @@
-const $CustomPortalBuilder = Java.loadClass("net.kyrptonaught.customportalapi.api.CustomPortalBuilder")
+const { $CustomPortalBuilder } = global.classes
 
 StartupEvents.postInit(() => {
-    $CustomPortalBuilder
+    /*$CustomPortalBuilder
         .beginPortal()
         .frameBlock("deeperdarker:gloomslate")
         .lightWithItem("operation_starcleave:firmament_rejuvenator")
@@ -18,8 +18,17 @@ StartupEvents.postInit(() => {
         .destDimID("minecraft:overworld")
         .returnDim("bro:void", true)
         .tintColor(5223679)
-        .registerPortal()
+        .registerPortal()*/
     
+    $CustomPortalBuilder
+        .beginPortal()
+        .frameBlock("betternether:blue_obsidian")
+        .lightWithItem("minecraft:echo_shard")
+        .destDimID("deeperdarker:otherside")
+        .returnDim("shroud:shroud", true)
+        .tintColor(2871808)
+        .registerPortal()
+
     $CustomPortalBuilder
         .beginPortal()
         .frameBlock("operation_starcleave:nucleic_fissureroot")

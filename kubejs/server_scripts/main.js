@@ -82,13 +82,30 @@ BlockEvents.placed("cnbridge:dimensional_drive", ($) => {
     }
 })
 
+BlockEvents.placed(($) => {
+    if ($.block.hasTag("waystones:is_teleport_target")) {
+        if ($.level.getDimensionKey() === "shroud:shroud" || $.level.getDimensionKey() === "deeperdarker:otherside") {
+            $.player.tell('§3Temporal energy crackles as the future rejects this device.')
+            $.cancel()
+        }
+    }
+})
+
+NativeEvents.onEvent('net.neoforged.neoforge.event.level.BlockEvent$PortalSpawnEvent', ($) => {
+    $.setCanceled(true)
+})
+
+NativeEvents.onEvent('com.kyanite.deeperdarker.content.blocks.OthersidePortalBlock$PortalSpawnEvent', ($) => {
+    $.setCanceled(true)
+})
+
 EntityEvents.spawned(($) => {
     // no northstar rockets in the overworld >:(
-    if ($.entity.toString().startsWith("RocketContraptionEntity") && $.level.getDimensionKey().path === "overworld") {
+    if ($.entity.toString().startsWith("RocketContraptionEntity") && !$.level.getDimensionKey().path.endsWith("orbit")) {
         $.entity.disassemble()
         $.entity.kill()
         $.entity.remove()
-        $.server.playerList.broadcastSystemMessage('§6Epstein drive (Northstar) rockets cannot launch from earth. Use a physics contraption with thrusters to get to earth orbit.', false)
+        $.server.playerList.broadcastSystemMessage('§6Epstein drive (Northstar) rockets cannot launch from the planet. Use a physics contraption with thrusters to get to orbit.', false)
     }
 })
 /*
@@ -173,7 +190,7 @@ const ore_loot_overrides = {
     "minecraft:glowstone_dust": "northstar:raw_glowstone_ore",
     "modern_industrialization:monazite_dust": ["umines:monazite-sm", "umines:monazite-ce"],
     "minecraft:redstone": "createoreexcavation:raw_redstone",
-    "minecraft:andesite": "createsifter:andesite_pebble"
+    //"minecraft:andesite": "createsifter:andesite_pebble"
 }
 
 const count_overrides = {
@@ -217,8 +234,12 @@ LootJS.lootTables(($) => {
 //    }
     // :(
     $.getBlockTable("minecraft:stone").modifyEntry(($entry) => {
-        console.log($entry.item.id)
         $entry.setItem("survivalistessentials:rock_stone")
+        $entry.setCount([0, 4])
+        return $entry
+    })
+    $.getBlockTable("burnt:burnt_log").modifyEntry(($entry) => {
+        $entry.setItem("minecraft:charcoal")
         $entry.setCount([0, 4])
         return $entry
     })
@@ -242,11 +263,6 @@ const sleeping_bag_colors = [
     "red",
     "black"
 ]
-/*
-const $KnownTiers = Java.loadClass("dev.lukebemish.excavatedvariants.impl.KnownTiers")
-    $KnownTiers.KNOWN_TIERS.remove(null)
-    console.log($KnownTiers.KNOWN_TIERS.keySet())
-    console.log(JSON.stringify($KnownTiers.KNOWN_TIERS))*/
 
 PlayerEvents.loggedIn(($) => {
     const difficulty = $.server.getWorldData().getDifficulty().name()
@@ -269,7 +285,6 @@ PlayerEvents.loggedIn(($) => {
         $.server.runCommandSilent(`give ${$.entity.username} redstonepen:quill`)
         $.server.runCommandSilent(`give ${$.entity.username} minecraft:cooked_beef 64`)
         $.server.runCommandSilent(`give ${$.entity.username} minecraft:crafting_table`)
-        $.server.runCommandSilent(`give ${$.entity.username} charcoal_pit:bloomery_brick`)
         $.server.runCommandSilent(`give ${$.entity.username} minecraft:coal 64`)
         $.server.runCommandSilent(`give ${$.entity.username} minecraft:iron_ingot 64`)
         $.server.runCommandSilent(`give ${$.entity.username} minecraft:copper_ingot 64`)
@@ -305,6 +320,8 @@ PlayerEvents.tick(($) => {
             $.server.runCommandSilent(`execute as ${$.entity.username} run drivetransfer earth`)
         } else if ($.level.getDimensionKey() === "minecraft:overworld" && $.entity.getPos().y() > 2000) {
             $.server.runCommandSilent(`execute as ${$.entity.username} run drivetransfer earth_orbit`)
+        } else if ($.level.getDimensionKey() === "minecraft:overworld" && $.entity.getPos().y() < -128) {
+            
         }
     }
 })

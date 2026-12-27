@@ -1,7 +1,7 @@
 {
   "terrainToggle": true,
-  "terrainStart": -10.0,
-  "terrainEnd": 150.0,
+  "terrainStart": 70.0,
+  "terrainEnd": 130.0,
   "rainConfig": {
     "rainToggle": true,
     "rainStart": 0.0,

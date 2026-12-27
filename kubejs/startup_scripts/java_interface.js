@@ -20,7 +20,9 @@ global.classes = load_classes({
     "dev.elrol.arrow.modernelements.data": ["CompoundDefinition", "CompoundType", "Formula", "MatterState", "IChemicalObject"],
     "net.kyrptonaught.customportalapi.api": ["CustomPortalBuilder"],
     "dev.latvian.mods.rhino.type": ["TypeInfo"],
-    "appeng.api.networking": ["GridHelper"]
+    "appeng.api.networking": ["GridHelper"],
+    "net.kyrptonaught.customportalapi.api": ["CustomPortalBuilder"],
+    "guideme": ['GuidesCommon']
 })
 
 global.events = load_classes({

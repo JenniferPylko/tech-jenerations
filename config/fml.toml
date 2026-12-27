@@ -10,8 +10,6 @@ versionCheck = false
 defaultConfigPath = "defaultconfigs"
 #Disables Optimized DFU client-side - already disabled on servers
 disableOptimizedDFU = true
-#Early window provider
-earlyWindowProvider = "SimpleCustomEarlyLoading"
 #Early window width
 earlyWindowWidth = 854
 #Early window height
@@ -24,6 +22,8 @@ earlyWindowMaximized = true
 earlyWindowSkipGLVersions = []
 #Squir?
 earlyWindowSquir = false
+#Early window provider
+earlyWindowProvider = "fmlearlywindow"
 
 #Define dependency overrides below
 #Dependency overrides can be used to forcibly remove a dependency constraint from a mod or to force a mod to load AFTER another mod
@@ -31,6 +31,5 @@ earlyWindowSquir = false
 #Example dependency override for the mod with the id 'targetMod': dependency constraints (incompatibility clauses or restrictive version ranges) against mod 'dep1' are removed, and the mod will now load after the mod 'dep2'
 #dependencyOverrides.targetMod = ["-dep1", "+dep2"]
 [dependencyOverrides]
-	via_romana = ["-dataanchor"]
 	sodiumcoreshadersupport = ["-sodium"]
-	create_linear_motion_simulated = ["-simulated", "-sable"]
+	createdynlight = ["-sodiumdynamiclights", "+sodium_dynamic_lights"]

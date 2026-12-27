@@ -20,6 +20,8 @@
 	craftLight = true
 	#If true, replace torches, lanterns, etc. in loot tables with unlit versions.
 	replaceInLootTables = true
+	#Set to false to disable warning messages about optimizers breaking the campfire.
+	optimizerWarning = true
 
 #Oil Can Settings
 [oil_can]

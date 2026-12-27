@@ -39,27 +39,20 @@ Crafting tables are twice as fast as inventory crafting. You can make planks wit
 Craft a fire starter to start making charcoal.
 <Recipe id="hardcore_torches:fire_starter" />
 
-A log pile must be surrounded by solid blocks. Ignite one side of the log pile then quickly cover it.
+Place logs somewhere the fire can't spread. Sand, gravel, or stone are all good choices. Light the logs with your fire starter and let them burn out.
 <GameScene zoom="4">
-    <Block id="charcoal_pit:log_pile" />
-    <BlockAnnotation x="0" y="0" z="0">Ignite this block then cover it</BlockAnnotation>
-    <Block id="minecraft:dirt" x="1" />
-    <Block id="minecraft:dirt" x="1" y="1" />
-    <Block id="minecraft:dirt" x="1" y="-1" />
-    <Block id="minecraft:dirt" x="-1" />
-    <Block id="minecraft:dirt" x="-1" y="1" />
-    <Block id="minecraft:dirt" x="-1" y="-1" />
-    <Block id="minecraft:dirt" y="1" />
-    <Block id="minecraft:dirt" y="-1" />
-    <Block id="minecraft:dirt" z="1" />
-    <Block id="minecraft:dirt" x="1" z="1" />
-    <Block id="minecraft:dirt" x="1" y="1" z="1" />
-    <Block id="minecraft:dirt" x="1" y="-1" z="1" />
-    <Block id="minecraft:dirt" x="-1" y="1" z="1" />
-    <Block id="minecraft:dirt" y="1" z="1" />
-    <Block id="minecraft:dirt" x="1" y="-1" z="-1" />
-    <Block id="minecraft:dirt" x="-1" y="-1" z="-1" />
-    <Block id="minecraft:dirt" y="-1" z="-1" />
+    <Block id="burnt:blazing_log" />
+    <Block id="burnt:wood_fire" z="-1" />
+    <Block id="minecraft:gravel" x="1" y="-1" />
+    <Block id="minecraft:gravel" y="-1" />
+    <Block id="minecraft:gravel" x="-1" y="-1" />
+    <Block id="minecraft:gravel" x="1" y="-1" z="1" />
+    <Block id="minecraft:gravel" x="1" y="-1" z="-1" />
+    <Block id="minecraft:gravel" x="-1" y="-1" z="-1" />
+    <Block id="minecraft:gravel" y="-1" z="-1" />
+    <Block id="minecraft:gravel" y="-1" z="1" />
 </GameScene>
+
+Fully burnt wood will drop charcoal when broken.
 
 You now have everything you need to build a wooden shelter and keep it lit.

@@ -19,3 +19,7 @@
 	# Default: 20
 	# Range: > 1
 	oreRadiationEmitRate = 10
+
+[compatibility]
+	#Expose external power capabilities, such as Forge Energy, alongside Electrodynamics.
+	allowExternalPowerSources = false

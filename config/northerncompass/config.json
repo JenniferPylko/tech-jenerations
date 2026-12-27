@@ -16,6 +16,25 @@
     "chronodawn:chronodawn": null,
     "minecraft:overworld_caves": null,
     "shroud:shroud": null,
-    "shroud:limbo": null
+    "shroud:limbo": null,
+    "deepspace:sarrion": null,
+    "deepspace:luna": null,
+    "deepspace:space": null,
+    "stellaris:moon": null,
+    "stellaris:mars_orbit": null,
+    "stellaris:venus": null,
+    "stellaris:orbit": null,
+    "stellaris:mercury": null,
+    "stellaris:mars": null,
+    "stellaris:jupiter": null,
+    "stellardepths:moon": null,
+    "stellardepths:space": null,
+    "northstar:orbit": null,
+    "call_from_rapa_cosmo:alien_dream": null,
+    "rocketnautics:moon": null,
+    "rocketnautics:deep_space": null,
+    "call_from_rapa_cosmo:space_time": null,
+    "cosmowarp:hyperspace_deep": null,
+    "cosmowarp:hyperspace": null
   }
 }

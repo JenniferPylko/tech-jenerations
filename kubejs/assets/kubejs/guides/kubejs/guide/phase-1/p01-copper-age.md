@@ -14,12 +14,12 @@ navigation:
 
 Once you've made a flint pickaxe, you'll be able to mine copper.
 
-<Recipe id="charcoal_pit:flint_pick" />
+<Recipe id="minecraft:stone_pickaxe" />
 
-To process the raw copper, you'll need to build a bloomery.
+To process the raw copper, you'll need to build a crucible.
 
-<Recipe id="charcoal_pit:bloomery_brick" />
+<Recipe id="fireandflames:crucible_controller" />
 
-With (char)coal and a block of raw copper you can make a copper bloom, then work it with a pickaxe to get copper ingots.
+You can now melt copper and cast some basic forms.
 
-You'll now be able to craft copper tools. Copper pickaxes last significantly longer than stone pickaxes, making them essential for mining.
+You'll now be able to craft copper tools. Copper pickaxes last significantly longer than flint pickaxes, making them essential for mining.

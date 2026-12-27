@@ -1,6 +1,7 @@
 # mods stick stuff in all sorts of places
 /*
 !.gitignore
+!/AGENTS.md
 !/kubejs
 /kubejs/README.txt
 /kubejs/documentation
@@ -150,6 +151,7 @@
 !/config/railways-server.toml
 !/config/reducedloot-common.toml
 !/config/reducedores-common.toml
+!/config/reflowing.properties
 !/config/resourcepackoverrides.json
 !/config/revamped_phantoms.json
 !/config/sereneseasonsplus-common.toml
@@ -193,6 +195,7 @@
 !/config/wardentools-common.toml
 !/config/wardentools-server.toml
 !/config/waystones-common.toml
+!/config/veilgrade-client.toml
 !/globalresources
 /globalresources/excavated_variants.zip
 !/config/spark

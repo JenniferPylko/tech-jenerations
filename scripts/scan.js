@@ -13,12 +13,12 @@ const content_dirs = [
 const base_index = {
     game: "minecraft",
     formatVersion: 1,
-    versionId: "0.3.0",
+    versionId: "0.4.0",
     name: "∫Tech Jenerations",
     summary: "",
     files: [],
     dependencies: {
-        neoforge: "21.1.233",
+        neoforge: "21.1.268",
         minecraft: "1.21.1"
     }
 }

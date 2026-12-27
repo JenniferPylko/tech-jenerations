@@ -20,7 +20,7 @@
 	"bridgingSnapStrength": 1.0,
 	"bridgingAdjacency": "CORNERS",
 	"perspectiveLock": "LET_BRIDGING_MOD_DECIDE",
-	"showDebugHighlight": true,
+	"showDebugHighlight": false,
 	"showNonBridgingDebugHighlight": false,
 	"showDebugTrace": false
 }

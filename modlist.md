@@ -2,144 +2,127 @@
 
 This information is pulled directly from Modrinth's API when building the mrpack index.
 
-- `Abandoned Watchtowers`
 - `Abridged`
+- `Abu Simbel - Ruins Structure ✅`
 - `Accessories`
 - `Accessories Compatibility Layer`
+- `Acedium Sodiumized`
+- `Advanced Chimneys`
 - `Additional Structures`
+- `Large Ore Deposits`
 - `AdoraBuild: Structures`
+- `Pollution of the Realms`
 - `AE2 Dynamic Trees Fix`
 - `Applied Energistics 2 Wireless Terminals`
-- `Create: Crafts & Additions and Aeronautics Compat`
 - `Copycats+ aeronautics weight`
-- `Create Aeronautics: Compatability`
+- `Create Aeronautics: Compatibility`
+- `Aeronautics Hot Air Fix`
 - `Aeronautics Propeller Blur`
 - `Aeronautics:Addition`
 - `Almanac`
 - `Almost Unified`
 - `AU: Immersive Engineering`
 - `Alternate Current`
-- `Alternating Flux NeoForge`
 - `Ambient Environment`
-- `Amendments`
+- `Ancient Jungle Ring - Ruins Structure ✅`
 - `Ancient Enchantment Temple`
-- `Animal Genders`
 - `AppleSkin`
 - `Applied Generators`
-- `Applied Mekanistics`
-- `Applied Create`
 - `Applied Energistics 2`
-- `AppFlux`
-- `Applied Pneumatics`
+- `Applied Flux`
 - `Applied KubeJS`
 - `Architectury API`
-- `Ascended Arts`
 - `Ash API`
-- `AStages`
 - `Astrological (End Terrain & Biomes)`
-- `Athena`
+- `Astruct`
+- `Async Logger`
+- `AsyncParticles`
 - `Atmospheric`
 - `AlmostUnifiedDrops`
 - `Auth Me`
-- `Automatic Operator`
+- `bad packets`
 - `BaguetteLib`
 - `Balm`
-- `Epic Fight - Battle Arts`
-- `Battle Arts API`
-- `BCLib Neoforge`
+- `BCLib: New Dawn`
 - `Create: Bells & Whistles`
-- `Better Compatibility Checker`
+- `Better Advanced Tooltips`
 - `Snowy Biomes: Enhanced`
-- `Better Beds`
 - `Better Biome Reblend`
 - `Better Days`
-- `BetterEnd Neoforge`
-- `Better Fusion Reactor for Mekanism`
-- `BetterNether Neoforge`
+- `BetterEnd: New Dawn`
+- `BetterNether: New Dawn`
 - `Better Falling`
-- `Better Library`
 - `Better Tooltips`
 - `Create: Big Contraptions`
-- `Biolith`
 - `Biome Extractor`
 - `Biomes O' Plenty`
 - `Biomes O' Remin`
 - `BiomeSpy`
 - `Birch Watchtower - Structure ✅`
-- `Create: Bits 'n' Bobs`
-- `Blastcraft`
 - `Blazing Bamboo Continued`
 - `Blueprint`
-- `Boids`
 - `Bookshelf`
 - `Bridging Mod`
 - `BucketLib`
-- `Burn By Soul Fire`
-- `Burnt Basic`
+- `Burnt + Additions`
+- `Burnt-Fighters`
+- `Burnt`
+- `Burnt: Cold Sweat Compat`
+- `Burnt Dynamic Trees`
 - `Concurrent Chunk Management Engine (NeoForge)`
 - `Cable Facades`
 - `Castle Shift`
 - `Ceramic Bucket`
+- `Cerulean`
 - `C: FMG and C: DG Compatibility`
 - `Chalk`
-- `Charcoal Pit 4`
 - `Chat Heads`
 - `Chemica`
-- `Chemical Science`
 - `Chrono Dawn`
-- `CIT: Hotfix for Enchanted Books`
-- `CIT Resewn`
-- `CITResewnNeoPatcher`
-- `Civilis Technology Compatibility`
+- `Civillis Technology Compatibility`
 - `Civillis`
 - `Climate Rivers`
 - `Cloth Config API`
-- `Create More Seats`
 - `Cobweb`
 - `Create Ore Excavation Deposits`
-- `⛏️ Create Ore Excavation x Mekanism`
 - `Cold Sweat`
 - `Cold Sweat and Aeronautics`
+- `Cold Sweat: Altitude`
 - `Collective`
-- `Colorful Hearts`
-- `Colorful Bricks!`
-- `Colorful Redstone Lamps`
-- `Command Structures`
 - `Compat API`
 - `Compat Structure`
+- `Complexity Analyzer`
+- `Configurable`
 - `Sinytra Connector`
 - `Connector Extras`
-- `Continuity`
+- `Contraption Lights (Bi-directional Coloured Dynamic Lights)`
 - `Controlify (Controller support)`
 - `Controlling`
-- `Copper Age Backport`
 - `Create: Copycats+`
 - `CorgiLib`
+- `Create Cosmonautics`
+- `Cosmonautics: Deep Air`
+- `Cosmonautics: Warp Drive`
 - `Custom Portal API Reforged`
-- `CraftPresence`
+- `CrashExploitFixer`
 - `Create Aeronautics: Boat Propellers`
-- `Create Encased`
 - `Create`
 - `Create Aeronautics`
 - `Create Aeronautics Lift Patch`
 - `Create Sable Dynamic Lights`
 - `Create: Dynamic Lights`
-- `Create: EasyFilling`
 - `Create: Enchantment Industry`
 - `Create: Extended Wrenches`
 - `Create: More Girder`
 - `Create: New Age`
-- `Create: Northstar-Aeronautics Compatibility`
-- `Create Stuff 'N Additions`
 - `Create touchpad scrolling fix`
+- `Create Train Doors (Create Train Utilities)`
 - `Create Crafts & Additions`
 - `Create: Addon Compatibility`
+- `Create Aeronautics Physics Gantry`
 - `Create: Applied Kinetics`
-- `CreateBetterFps`
 - `Create Aeronautics: burner fuel`
 - `CreateTagsFix`
-- `Create: Chemistry`
-- `Create Deco`
 - `Create: Diesel Generators`
 - `Create: Dragons Plus`
 - `Create: Enchantable Machinery`
@@ -148,28 +131,26 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Create: Ender Transmission`
 - `Create: Filters Anywhere`
 - `Create Horse Power`
+- `Create JEI Compat`
 - `Create Low-Heated`
+- `Create: Metallurgy`
 - `Create: Meta Logistics`
-- `Create: Nether Industry`
 - `Create: New Beginnings`
 - `Create: Create O' Plenty (Create + Biomes O' Plenty Mod compat)`
 - `Create Ore Excavation`
 - `Create Picky Wheels`
 - `Create Propulsion: Simulated`
-- `Create: Pure Glass`
-- `Create Railways Navigator`
 - `Create: Recipe Conflict Fixer`
+- `Create: Redstone Link GUI`
 - `Create: More Sandpapers`
-- `Create: Stuff 'N Additions - Tank Fix (Spout, Curios & Upgrade)`
 - `Create: Sensors`
-- `Create Sifting`
 - `Create Stock Bridge`
 - `Create: Threaded Trains`
 - `Create: real stack size`
 - `Create Aeronautics: Automated Logistics`
 - `Create Aeronautics: Transmission & Linkage`
+- `Create: Alarm`
 - `Create: Blocks & Bogies`
-- `Create: Better Motors`
 - `Create: Blazing Hot`
 - `Create: Cold Sweat`
 - `Create: Compat Core`
@@ -179,128 +160,110 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Create: Easy Structures`
 - `Create: Ironworks`
 - `Create: Limited`
-- `Create : Linear Motion Simulated`
 - `Create: Let The Adventure Begin`
-- `Create: Melodies & Mechanisms`
-- `Create: Crafts & (More) Additions`
-- `Create: More Pipes n' Things`
 - `Create: Oxidized`
 - `Create: Pattern Schematics`
 - `Create: Pillager Arise`
-- `Create: Polymer`
 - `Create: Reactive Stress (CRS)`
 - `Create: Rock & Stone`
 - `Create: Rustic Structures`
 - `Create Regions Unexplored Compat: Crushing`
 - `Create: structures overhaul`
+- `Create Deep Seas [BETA]`
 - `Create Train Parts`
 - `Create Train Physics`
 - `Create: Trimmed`
 - `Cristel Lib`
 - `Crops Love Rain`
-- `Crossroads`
 - `Curios API`
-- `Custom Nether Portal`
 - `Dark Orion`
 - `Dark Forest Watchtower - Structure ✅`
 - `darkaroundme`
 - `Darker Depths`
 - `Dark Paintings`
 - `Data Anchor`
+- `Dungeons And Villages: Deeper and Darker`
 - `Deeper and Darker`
 - `Deep Dark Trader`
 - `Deimos`
-- `Create: Design n' Decor`
+- `Delfos - Ruins Structure ✅`
+- `Despawn Tweaks`
 - `KubeJS Diesel Generators`
 - `Diagonal Fences`
 - `Diagonal Walls`
 - `Diagonal Windows`
 - `Dimensional Leap`
-- `Dimensional Sable`
 - `Distant Friends`
 - `Distant Horizons`
-- `Create: Dreams & Desires`
 - `Doppler`
-- `Cree's Dynamic Doors`
+- `Dynamic Doors`
 - `DragonLib`
+- `Drippy Loading Screen`
+- `Dynamic Trees - BetterEnd`
+- `Dynamic Trees - BetterNether`
 - `Dynamic Trees - Biomes O' Plenty`
 - `Dynamic Trees - Oh The Biomes We've Gone`
 - `Dynamic Trees - Regions Unexplored`
 - `Dynamic Trees - Terralith`
-- `Dungeons And Villages: Deeper and Darker`
+- `Dynamic Trees - VanillaBackport`
 - `Dungeons and Taverns Ancient City Overhaul`
 - `Dungeons and Taverns`
 - `When Dungeons Arise`
 - `When Dungeons Arise: Seven Seas`
+- `Dye Depot`
 - `Dynamic Trees for Nature's Spirit`
-- `Dynamic Asset Generator`
 - `Dynamic Crops`
-- `Dynamic Electricity`
+- `Dynamic Felling`
 - `Dynamic Trees Addon Lib`
 - `Dynamic Trees`
 - `Dynamic Trees Plus`
 - `Echoes`
 - `Echoes of The End ( Structures)`
 - `Ecological`
-- `Electrodynamics`
-- `EMI`
-- `EMIffect`
-- `EMI professions (EMIP)`
-- `EMI: Create Schematics`
-- `EMI Enchanting`
-- `EMI Loot`
-- `EMI Ores`
+- `EfficientHashing`
 - `Enchantment Descriptions`
 - `Enderpearl Backport`
-- `Engineered Compatibility`
-- `Entity Culling`
-- `[EMF] Entity Model Features`
-- `[ETF] Entity Texture Features`
+- `Enhanced Celestials 2: Core`
 - `Environmental`
 - `Epic Fight`
 - `Epic Fight: Skill Tree`
 - `Epic Fight - Mod Compat`
-- `Essentials`
-- `Euphonium`
-- `Every Compat (Wood Good)`
-- `Evolved Mekanism`
-- `Excavated Variants`
 - `You Wouldn't Put Gunpowder In A Furnace`
 - `Explorer's Compass`
 - `Explorify`
 - `Explosive Enhancement: Reforged`
-- `Exposure`
 - `Exposure: Detective`
+- `Exposure`
 - `Exposure: Expanded`
 - `Exposure: Polaroid`
 - `Extended Industrialization`
-- `EMI Addon: Extra Mod Integrations`
 - `Fabrishot`
-- `Falling Leaves (NeoForge/Forge)`
 - `Falling Snow`
 - `FancyMenu`
-- `Fast Paintings`
+- `Fast Item Frames`
+- `FastSuite`
 - `Feature Recycler`
 - `Female Gender Mod`
 - `FerriteCore`
 - `Fiber-Optic Cables`
-- `First-person Model`
+- `filterlab`
+- `Fire and Flames`
 - `Fish of Thieves`
 - `Fiw Bosses`
+- `Flerovium`
 - `Flowing Fluids`
-- `Create：FluidLogistic`
-- `Fog`
+- `Create: FluidLogistics`
 - `Forest Watchtower - Structure ✅`
 - `Forge Config API Port`
+- `ForgeEndertech`
 - `Forgified Fabric API`
 - `Forgotten Church`
 - `Formations (Structure Library)`
 - `Formations Nether`
 - `Formations Overworld`
 - `Fullblock Energistics`
-- `Fusion (Connected Textures)`
 - `Fzzy Config`
-- `Gabou's Libs - New logo LIZZARRDD`
+- `Gabou's Libs`
 - `Gardens of the Dead`
 - `Geckolib`
 - `Giant Lily Pads`
@@ -315,16 +278,17 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Gravestone and Sable Compatibility Patch`
 - `Greeneries`
 - `Grid and FE`
-- `Grounded`
 - `GuideME`
+- `Hybrid API [HAPI]`
 - `Hardcore Torches`
 - `Hearths`
 - `Highlight`
 - `Item Highlighter`
-- `History Stages`
 - `Hollowmarch`
 - `Hopo Better Mineshaft`
 - `HRTF Fix`
+- `Hybrid Aquatic`
+- `Hybrid Birds`
 - `Iceberg`
 - `Icebreak`
 - `iChunUtil`
@@ -334,45 +298,50 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `ImmediatelyFast`
 - `Immersive Energistics`
 - `Immersive Engineering`
+- `Immersive Lanterns (Unofficial-Fix)`
 - `Immersive Petroleum`
-- `Incendium`
-- `Industrial Foregoing`
+- `Incendium Legacy`
 - `Infinity Cave`
 - `Info Tools`
-- `Iris & Oculus Flywheel Compat`
-- `Iris Shaders`
-- `Iris Veil Compat`
-- `Item interactions mod`
 - `Ixeris`
+- `JackItToMe (JEI/REI/EMI)`
 - `Jade 🔍`
 - `Jade Addons (Neo/Forge)`
-- `JAOPCA`
-- `JAOPCA Extras`
+- `Japanese Castle - Structure ✅`
 - `Japanese Offering Shrines`
+- `Japanese Temple - Structure ✅`
+- `Just Enough Items (JEI)`
+- `JEI Crafting Tree`
+- `JEIModelBridge`
 - `Just Enough Immersive Multiblocks`
 - `Jungle Watchtower - Structure ✅`
 - `Just Enough Breeding (JEBr)`
-- `Just Enough Mekanism Multiblocks`
+- `Just Enough Professions (JEP)`
+- `Just Enough Recipe Sharing (JERS)`
+- `Just Enough Resources (JER)`
 - `keybindjs`
-- `Keychains: Supplementaries`
 - `Kiwi 🥝`
+- `KubeJS Create Automation`
 - `Konkrete`
 - `Kotlin for Forge`
+- `KotlinLangForge`
+- `KryptonFoxified`
+- `Ksyxis`
 - `KubeJS Create`
-- `KubeJS Mekanism`
+- `KubeJS JEI Info Removal`
 - `KubeJS`
 - `KubeJSable`
+- `KubeJS Additions`
 - `KubeJS Offline`
-- `KubeJS Mekanism Extends`
 - `Labyrythm`
 - `LanternLib`
 - `Lava Turns Sand into Glass`
 - `Legendary Monsters`
-- `Let Me Despawn`
 - `Lightning Generator`
 - `Lithium`
+- `Lithosphere`
 - `Lithostitched`
-- `Living Things`
+- `LivingThings`
 - `Load My F***ing Tags`
 - `LootJS: KubeJS Addon`
 - `Lost Libraries`
@@ -383,91 +352,81 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Medieval Buildings`
 - `Medieval Buildings [End Edition]`
 - `Medieval Buildings [Nether Edition]`
-- `MEGA Cells`
 - `Megalo's AIO - NeoForge Edition`
-- `Mekanism`
-- `Mekanism Generators`
-- `Mekanism Tools`
-- `Mekanism: Ponders`
-- `Mekanism The Factory Must Grow Compatibility`
-- `Mekanism:More Machine`
-- `Mekanism x Create: Northstar`
 - `Melody`
+- `MezzConfig`
 - `ME-Beam-Former`
 - `MidnightLib`
 - `Mindful Darkness`
 - `MixinTrace Reforged`
-- `Model Gap Fix`
 - `Modern Dynamics`
 - `Modern Industrialization`
 - `Modern Elements`
 - `ModernFix`
 - `Modern Nuclearization`
-- `Modular Force Field Systems`
 - `Create: Molten Vents`
 - `MES - Moog's End Structures`
 - `MMV - Moog's Missing Villages`
 - `MNS - Moog's Nether Structures`
 - `MSS - Moog's Soaring Structures`
+- `Moog's Structure Lib (moogs_structures)`
 - `MTR - Moog's Temples Reimagined`
 - `MVS - Moog's Voyager Structures`
-- `Moog's Structure Lib (moogs_structures)`
-- `Moonlight Lib`
 - `More Create Burners`
 - `MoreJS: KubeJS Addon`
 - `Mouse Tweaks`
+- `MouseTweaks x Accessories Fix`
 - `Create: Movable Tracks`
-- `M.R.U`
+- `MRU`
 - `Multiplayer Server Pause`
 - `Musket Mod`
+- `Mycenae - Ruins Structure ✅`
 - `Natural Temperature`
 - `Nature's Compass`
 - `Nature's Spirit`
 - `NBT Autocomplete`
 - `Nemo's Inventory Sorting`
 - `Nemo's Blooming Blossom`
-- `Serene Seasons Plus`
+- `Not Enough Recipe Book [NERB]`
+- `Neruina - Ticking Entity Fixer`
 - `NetherPortalFix`
 - `Nether Portal Spread`
 - `Nether Skeletons`
+- `Newgrange - Ruins Structure ✅`
 - `Noisiumed`
 - `NoPackCompatCheck`
 - `Northern Compass`
 - `Create: Northstar - Redux`
-- `Not Enough Recipe Book [NERB]`
-- `Not Enough Animations`
-- `Not Enough Crashes`
-- `Nuclear Science`
+- `Nuclear Radiation`
 - `Nullscape`
 - `Ocean Villager Trader`
 - `Ocean Lily Pad Village`
 - `ShatterLib | OctoLib`
-- `Oculus For Simple Clouds - NEW LOGO`
 - `Oh The Biomes We've Gone`
 - `Oh The Trees You'll Grow`
 - `Create: Old Infrastructure`
 - `Operation: Starcleave`
 - `OreFix`
-- `Oritech`
 - `oωo (owo-lib)`
-- `Create: Pantographs & Wires`
+- `Packet Fixer`
 - `Particle Core`
-- `Patchouli`
 - `Patience`
-- `Perception`
+- `Paxi`
+- `Petra - Ruins Structure ✅`
 - `Presence Footsteps x Sable (Aeronautics Compat)`
 - `Philips Ruins`
 - `Pick Up Notifier`
 - `Piglin Conservatory v3.0`
+- `Placebo`
 - `Plains Watchtower - Structure ✅`
-- `PneumaticCraft Electrostatic Fix`
-- `PneumaticCraft: Repressurized`
+- `Platform`
+- `playerAnimator`
 - `Polymorph`
-- `Polytone`
+- `Create: Power Components`
+- `Create: Power chip`
 - `Create: Power Grid`
 - `Presence Footsteps [FORGE]`
 - `Prickle`
-- `ProbeJS`
 - `Prometheus`
 - `Pufferfish's Biome Dither`
 - `Puzzles Lib`
@@ -476,53 +435,52 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Steam 'n' Rails Neoforge`
 - `Recipe Fixer`
 - `Recipe Integration`
+- `Redirected`
 - `Redstone Pen`
-- `ReducedLoot`
-- `ReducedOres`
+- `Reduced Loot`
+- `Reduced Ores`
 - `Reese's Sodium Options`
 - `Epic Fight - Rapier Moveset Addon`
 - `Regions Unexplored`
 - `Remin: Realistic Minerals`
 - `Repurposed Structures - Neoforge/Forge`
-- `Repurposed Structures - PneumaticCraft: Repressurized Compat`
+- `Create: Resourceful Refinement`
 - `Resourceful Config`
-- `Resourceful Lib`
-- `Resource Pack Overrides`
 - `Restless Legions`
 - `Revamped Phantoms`
 - `Rhino`
-- `Rusted`
+- `Rutile`
 - `Sable Chunk Guard`
 - `Sable`
 - `Sable: Weighted - Add-On Bundle`
-- `Sable: Weighted - Create: TFMG`
-- `Sable: Destructive`
-- `Sable AABB Fix`
+- `Sable Beyond`
+- `Sable: Collision damage  (Create Aeronautics)`
 - `Jade Sable Compat`
 - `Sable: Physics Compat`
-- `Create Stuff 'N Additions x Sable & Aeronautics Compat`
 - `Sable Pathfinder`
 - `Savanna Watchtower - Structure ✅`
 - `Schematic Energistics`
 - `Sculk Muffler`
 - `Sculk Transporting`
+- `Seamless Ores`
 - `Searchables`
 - `Seasonal Integration`
+- `Serene Seasons Gen Fix`
 - `Serene Seasons`
 - `ServerCore`
 - `Server Heater`
-- `Shard's Compat: Voltaic-Sable Compat`
 - `Shared Advancements`
 - `Shrouded`
 - `Simple Clouds`
-- `Simple Custom Early Loading`
 - `Simple Fog Control`
+- `Simply Tooltips`
 - `Skippy Pearls`
 - `Sleeping Bags`
 - `Small Biome Towers`
 - `Small Villager Greenhouse`
 - `Create Smart Bounds`
 - `Smithing Template Viewer`
+- `Create: Smog`
 - `Smooth Skies`
 - `Snow! Real Magic! ⛄`
 - `Snowy Villager Hotel`
@@ -538,23 +496,20 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Sparse Structures`
 - `Spawn Animations Compats`
 - `Spawn Animations`
-- `Fungal Infection:Spore`
 - `Spring to Life Backport`
-- `Spyglass Improvements`
 - `Create: Steam Powered`
-- `Every Compat (Stone Zone)`
+- `Stonehenge - Ruins Structure ✅`
 - `STRAYED FATES: Forsaken`
 - `Structory`
-- `Structory: Towers`
 - `Structure Expansion`
 - `Create Aeronautics Structures`
+- `Structure Generation Improver (SGI: Foundations!)`
 - `Structure Layout Optimizer`
+- `Strut Your Stuff (Struts)`
 - `Subsurface`
 - `Subterranean Expansion | Cave Update`
 - `Sunken Spires`
 - `Sunken Warrior Statue`
-- `Supplementaries`
-- `Supplementaries Squared`
 - `Survivalist Essentials`
 - `Taiga Watchtower - Structure ✅`
 - `Tectonic`
@@ -562,51 +517,46 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Custom Biome Saplings`
 - `Terralith`
 - `Tesseract API`
-- `Create: The Factory Must Grow`
+- `Create: TFMG Community Edition`
 - `The Biomes We've Gone  waystones compat`
-- `The Undergarden`
 - `Thick Air`
 - `Thief`
-- `ThirstWasFixed`
-- `Thirst Was Taken`
+- `Thirst Was Reclaimed`
 - `ThreatenGL`
 - `Tidal Towns`
 - `Tidy Binds`
-- `Titanium`
 - `The Lost Castle`
-- `TLib`
 - `Toasty's Mobs`
 - `Too Many Paintings!`
-- `TooManyRecipeViewers`
 - `Towers of the Wild Modded`
 - `Create: Towed`
 - `Towers of the Wild Modded - Extra Towers`
-- `Create Train Utilities`
+- `Create: TransFE`
 - `Transparent`
 - `Traveler's Titles`
 - `Trek`
 - `Create: Trial & Error`
 - `Trimmed`
+- `The Roads More Travelled [TRMT]`
+- `TxniLib`
 - `Towns and Towers`
 - `Unbreakables`
 - `Underground Bunkers`
 - `Unified Crops`
-- `UniLib`
 - `Unkindled`
 - `Unlit Campfire`
 - `Unlocked Void Sea  - Aeronautics Addon`
-- `Updating World Icon`
+- `Vanilla Backport`
 - `Variants&Ventures`
 - `Veil`
-- `Verdant`
-- `Via Romana: Infrastructure-Driven Fast Travel`
+- `VeilGrade`
+- `Veil Bonk`
 - `Villager Clock Tower`
 - `Villages&Pillages`
 - `Visual Workbench`
-- `Void: Expansion`
-- `Voltaic`
 - `What Am I Listening To?`
-- `Warpstack`
+- `Abandoned Watchtowers`
+- `Water Erosion Continued`
 - `Waystones`
 - `Waystones: Sable (Create Aeronautics Addon)`
 - `What's That Slot?`
@@ -615,18 +565,18 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `Woodworks`
 - `Worldgen Patches`
 - `WorldgenFeatureFix`
+- `WorldJS`
 - `Create + Sable : Server Spawn/Spawn Anchor on airship/subspaces`
-- `WorldWeaver Neoforge`
-- `WunderLib Neoforge`
+- `WorldWeaver: New Dawn`
+- `WunderLib: New Dawn`
 - `Xaero's Minimap`
 - `Xaero's Map Server Utils`
 - `Xaero Train Map`
 - `Xaero's World Map`
 - `YetAnotherConfigLib (YACL)`
 - `Yggdrasil`
-- `Yori3o's Grappling Hooks`
-- `YUNG's API`
 - `YUNG's Better Caves`
+- `YUNG's API`
 - `YUNG's Better Desert Temples`
 - `YUNG's Better Dungeons`
 - `YUNG's Better End Island`
@@ -639,55 +589,15 @@ This information is pulled directly from Modrinth's API when building the mrpack
 - `YUNG's Bridges`
 - `YUNG's Cave Biomes`
 - `YUNG's Extras`
+- `Fast Noise`
 - `Remove Stardust Labs Intro Message`
-- `Hybrid Aquatic`
 - `Just Enough Crafting Tree`
 - `Applied Kinetic recipe fix`
 - `Typewriter Day Counter`
 - `Mob Variations`
-- `3D Create mod track items`
-- `3D Vanilla`
-- `3D Muskets`
 - `AE2 GUI`
-- `Atmospheric Skies & Fog`
-- `Biome Dirt`
-- `Block Damage Fusion`
-- `Connected Vines`
-- `Connected Bricks`
-- `Connected Paths`
-- `Connected Rocks`
-- `Fusion connected copper grate`
-- `Connected Polished Stones`
-- `Create Touch-Ups`
-- `Create: Vanilla Reimagined`
-- `Create Waystones Texture + GUI`
-- `create style hopper`
-- `Crushed ores for Modern Industrialization`
-- `Connected Textures (CTM) Overhaul`
-- `DrX's Connected Logs`
 - `Enhanced Audio: Ambience (Sound Pack)`
 - `Enhanced Lightning Sound`
-- `Foggy Pale Garden (FPG) x Polytone`
-- `Fractal Enchantment Glint`
-- `Fusion 3D Items`
-- `Fusion Better Stained Glass`
-- `Fusion Block Transitions`
-- `Fusion Connected Blocks`
-- `Fusion Connected Glass`
-- `Fusion Stacking Items`
-- `Fusion Arid Glass`
 - `GUI Retextures`
 - `Hatsune Miku Created Minecraft`
-- `No Crosshair`
-- `No Z-Fighting`
-- `Purity was Shown`
-- `Snowy Sounds and Rain add-on!❄️`
-- `Sounds X Create`
 - `Sparkles: Stardust Labs Resourcepack`
-- `Standardized Ingots - Create and More!`
-- `Stone Brick Overlay`
-- `Create: Diesel Generators x TFMG`
-- `Water Caustics`
-- `Emissive Shaders`
-- `BiomeBloom`
-- `Better Pressure Plates`

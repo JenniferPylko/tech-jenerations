@@ -1,19 +1,13 @@
 {
   "requirements": [],
-  "objectives": [
-    {
-      "type": "questlog:item_obtain",
-      "item": "charcoal_pit:log_pile",
-      "required_amount": 1,
-      "name": "Make a log pile"
-    }, {
+  "objectives": [{
       "type": "questlog:item_obtain",
       "item": "hardcore_torches:fire_starter",
       "required_amount": 1,
       "name": "Craft a fire starter"
     }, {
       "type": "questlog:block_mine",
-      "block": "charcoal_pit:wood_ash",
+      "block": "burnt:burnt_log",
       "required_amount": 1,
       "name": "Dig through the ash"
     }

@@ -68,5 +68,10 @@
 	voicechatReverb: true,
 	voicechatReverbSelf: false,
 	voicechatMuffle: true,
-	voicechatMuffleVolume: true
+	voicechatMuffleVolume: true,
+	doppler: true,
+	dopplerStrength: 1.0,
+	dopplerMaxSemitones: 12.0,
+	dopplerSmoothingMs: 100,
+	dopplerDebug: false
 }

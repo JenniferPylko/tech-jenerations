@@ -15,5 +15,11 @@ yargs()
             await import("./pack.js")
         }
     )
+    .command("server",
+        "copy jars to ./server to test a dedicated server",
+        () => {}, async () => {
+            await import("./server.js")
+        }
+    )
     .help()
     .parse(argv.slice(2))

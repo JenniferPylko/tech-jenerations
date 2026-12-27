@@ -3,7 +3,6 @@
     "modernelements",
     "moderndynamics",
     "chemica",
-    "megalosaio",
     "minecraft",
     "create",
     "tfmg",
@@ -19,6 +18,7 @@
     "chemicalscience",
     "nuclearscience",
     "voltaic",
+    "megalosaio",
     "immersiveengineering"
   ],
   "priority_overrides": {

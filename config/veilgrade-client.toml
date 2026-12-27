@@ -1,0 +1,20 @@
+#Overall brightness offset. 0 = unchanged. Range -0.5 (darker) to 0.5 (brighter).
+# Default: 0.0
+# Range: -0.5 ~ 0.5
+brightness = 0.1
+#Contrast multiplier. 1.0 = unchanged. Below 1.0 flattens the image, above 1.0 punches it up.
+# Default: 1.0
+# Range: 0.5 ~ 2.0
+contrast = 1.2
+#Color saturation. 0.0 = fully greyscale, 1.0 = unchanged, above 1.0 = more vivid.
+# Default: 1.0
+# Range: 0.0 ~ 2.0
+saturation = 1.2
+#Warm/cool color shift. Negative = cooler/blue, 0 = unchanged, positive = warmer/orange.
+# Default: 0.0
+# Range: -1.0 ~ 1.0
+temperature = 0.1
+#Screen-edge darkening strength. 0 = off, 1 = strong vignette.
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+vignette = 0.0

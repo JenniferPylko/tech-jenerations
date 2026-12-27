@@ -19,7 +19,6 @@ ServerEvents.recipes(($) => {
     }
     for (const rule of manual_unification.fluid) {
         for (const ingredient of rule.replace) {
-            console.log(`processing ${ingredient}`)
             $.replaceInput({input: Fluid.of(ingredient, 1)}, Fluid.of(ingredient, 1), Fluid.of(rule.main, 1))
             $.replaceOutput({output: Fluid.of(ingredient, 1)}, Fluid.of(ingredient, 1), Fluid.of(rule.main, 1))
         }
@@ -43,12 +42,12 @@ ServerEvents.recipes(($) => {
 //        }
 //    })
 
-    $shaped_2x2(Item.of("kubejs:basic_mesh", 1), "minecraft:stick")
-
+    //$shaped_2x2(Item.of("kubejs:basic_mesh", 1), "minecraft:stick")
+/*
     $.recipes.createsifter.sifting([Output.of("minecraft:coarse_dirt", 0.15)], "minecraft:dirt", "kubejs:basic_mesh")
     $.recipes.createsifter.sifting([Output.of("minecraft:gravel", 0.15)], "minecraft:coarse_dirt", "kubejs:basic_mesh")
     $.recipes.createsifter.sifting([Output.of("minecraft:flint", 0.15)], "minecraft:gravel", "kubejs:basic_mesh")
-
+*/
     $.replaceInput({output: "modern_industrialization:fire_clay_dust"}, "modern_industrialization:brick_dust", "tfmg:fireclay_ball")
     $.replaceInput({}, "waystones:warp_stone", "waystones:warp_dust")
     $.replaceInput({output: "waystones:warp_stone"}, "minecraft:emerald", "minecraft:lodestone")
@@ -63,15 +62,18 @@ ServerEvents.recipes(($) => {
     $.replaceInput({input: "modern_industrialization:brick_dust", output: "minecraft:brick"}, "modern_industrialization:brick_dust", "minecraft:clay_ball")
     $.replaceInput({mod: "ae2", input: "#c:gems/quartz"}, "#c:gems/quartz", "minecraft:quartz")
     $.replaceInput({mod: "remin", input: "#c:gems/quartz"}, "#c:gems/quartz", "minecraft:quartz")
-    $.replaceInput({mod: "electrodynamics", input: "#c:gems/quartz"}, "#c:gems/quartz", "#c:gems/rose_quartz")
+//    $.replaceInput({mod: "electrodynamics", input: "#c:gems/quartz"}, "#c:gems/quartz", "#c:gems/rose_quartz")
     $.replaceInput({mod: "create", output: "#c:gems/rose_quartz", input: "#c:gems/quartz"}, "#c:gems/quartz", "minecraft:quartz")
     $.replaceInput({output: "create_new_age:generator_coil"}, "#c:ingots/copper", "#c:em_coil_item")
-    $.replaceInput({output: "ae2:quartz_fiber"}, "#c:glass_blocks/cheap", "electrodynamics:fiberglasssheet")
+//    $.replaceInput({output: "ae2:quartz_fiber"}, "#c:glass_blocks/cheap", "electrodynamics:fiberglasssheet")
     $.replaceInput({input: "ae2:quartz_fiber", not: {output: "fiberopticcables:fiber_optic_cable"}}, "ae2:quartz_fiber", "fiberopticcables:fiber_optic_cable")
     $.replaceInput({output: "fiberopticcables:fiber_optic_cable"}, "#c:gems/quartz", "ae2:quartz_fiber")
     $.replaceInput({output: "fiberopticcables:fiber_optic_cable"}, "#c:ingots/iron", "tfmg:rubber_sheet")
     $.replaceInput({output: "fiberopticcables:fiber_optic_transformer"}, "#c:gems/quartz", "ae2:quartz_fiber")
     $.replaceInput({output: "operation_starcleave:firmament_rejuvenator"}, Ingredient.of("minecraft:air"), "minecraft:nether_star")
+    $.replaceInput({output: "simulated:redstone_inductor"}, "create:copper_sheet", "modern_industrialization:inductor")
+    $.replaceInput({output: "tfmg:transformer"}, "tfmg:steel_casing", "powergrid:transformer_core")
+    $.replaceInput({output: "tfmg:transformer"}, "tfmg:copper_wire", "tfmg:large_coil")
 
     $.replaceOutput({output: "minecraft:wheat_seeds", mod: "emi_loot"}, "minecraft:wheat", "minecraft:air")
     $.replaceOutput({input: "#c:ingots/aluminum", output: "#c:ingots/bronze"}, "#c:ingots/bronze", "megalosaio:cu_aluminium_bronze_ingot")
@@ -130,9 +132,19 @@ ServerEvents.recipes(($) => {
         {output: "create:water_wheel"},
         {output: "create:large_water_wheel"},
         {output: "create:mechanical_crafter"},
-        {mod: "electrodynamics", output: "#c:gears"},
+//        {mod: "electrodynamics", output: "#c:gears"},
         {type: "create:crushing", output: "minecraft:redstone"},
-        {output: "create:millstone"}
+        {output: "create:millstone"},
+        {output: "immeng:wirecoil_me"},
+        {output: "immeng:wirecoil_me_dense"},
+        {output: "ae2:fluix_glass_cable", input: "ae2:quartz_fiber"},
+        {output: "ae2:charger"},
+        {output: "moregrid:transformer"},
+        {input: "minecraft:redstone", output: "ae2:fluix_crystal"},
+        {mod: "create_ironworks", type: "create:mixing"},
+        {output: "create:empty_blaze_burner"},
+        {output: "create:blaze_burner"},
+        {output: "createmetallurgy:refractory_mortar", type: "create:mixing"}
     ])
 
     $.shaped(Item.of("create:mechanical_crafter", 9), [
@@ -174,77 +186,74 @@ ServerEvents.recipes(($) => {
         C: "#create:casing"
     })
 
-    $.shaped(Item.of("tfmg:fireclay_ball", 3), ["AB ", "BA ", "   "], {A: "minecraft:clay_ball", B: "#c:dusts/bauxite"})
+    $.shaped(Item.of("tfmg:fireclay_ball", 3), ["AB ", "BA ", "   "], {A: "fireandflames:fire_clay_ball", B: "#c:dusts/bauxite"})
+    $.shaped(Item.of("createmetallurgy:refractory_mortar_ball", 3), ["AB ", "BA ", "   "], {A: "modern_industrialization:fire_clay_dust", B: "#c:sand"})
     $.shaped(Item.of("minecraft:blast_furnace"), ["AAA", "ABA", "CCC"], {A: "tfmg:fireproof_bricks", B: "minecraft:furnace", C: "#c:cobblestones"})
     $.shaped(Item.of("createhorsepower:horse_crank"), [" A ", "BAB", "CCC"], {A: "#c:weak_crafting_shaft", B: "survivalistessentials:rock_stone", C: "#c:cobblestones"})
     $.shaped(Item.of("create:millstone"), [" A ", "BCB", "DDD"], {A: "#c:weak_crafting_shaft", B: "survivalistessentials:rock_stone", C: "#c:chests", D: "#c:cobblestones"})
+    $.shaped(Item.of("ae2:fluix_glass_cable"), ["AAA", "BBB", "AAA"], {A: "immeng:wirecoil_me", B: "ae2:quartz_fiber"})
+    $.shaped(Item.of("moregrid:transformer"), ["   ", "A A", "B B"], {A: "#c:rods/all_metal", B: "tfmg:large_coil"})
+    $.shaped(Item.of("ae2:charger"), ["CCC", "A  ", "BDC"], {A: "moderndynamics:hv_cable", B: "tfmg:transformer", C: "#c:plates/pvc", D: "simulated:redstone_inductor"})
 
     $.recipes.create.crushing("waystones:warp_dust", "waystones:warp_stone")
     $.recipes.create.milling("waystones:warp_dust", "waystones:warp_stone")
     $.recipes.create.crushing(Output.of("kubejs:andesite_dust", 4), "minecraft:andesite")
     $.recipes.create.milling(Output.of("kubejs:andesite_dust", 4), "minecraft:andesite")
+
+    $.recipes.create.filling("ae2:fluix_crystal", [Fluid.of("create_alarm:redstone_acid_fluid"), "ae2:charged_certus_quartz_crystal"])
+    /*
     $.recipes.create.crushing("kubejs:andesite_dust", "createsifter:andesite_pebble")
     $.recipes.create.milling("kubejs:andesite_dust", "createsifter:andesite_pebble")
+*/
+
+    $.custom({
+        "type": "modern_industrialization:wiremill",
+        "duration": 100,
+        "eu": 2,
+        "item_inputs": [
+            {
+            "amount": 1,
+            "item": "ae2:fluix_pearl"
+            }
+        ],
+        "item_outputs": [
+            {
+            "amount": 2,
+            "item": "immeng:wirecoil_me_dense"
+            }
+        ]
+    })
+    $.custom({
+        "type": "modern_industrialization:wiremill",
+        "duration": 100,
+        "eu": 2,
+        "item_inputs": [
+            {
+            "amount": 1,
+            "item": "immeng:wirecoil_me_dense"
+            }
+        ],
+        "item_outputs": [
+            {
+            "amount": 4,
+            "item": "immeng:wirecoil_me"
+            }
+        ]
+    })
 
     $shaped_3x3_blend(Item.of("minecraft:cobblestone"), "#c:clay_balls", "#c:pebbles")
     $shaped_3x3_blend(Item.of("minecraft:bricks"), "#c:clay_balls", "minecraft:brick")
     $shaped_3x3_blend(Item.of("tfmg:fireproof_bricks"), "minecraft:brick", "tfmg:fireclay_ball")
     $shaped_3x3_blend(Item.of("modern_industrialization:fire_clay_dust"), "tfmg:fireclay_ball", "tfmg:fireclay_ball", "#c:dusts/bauxite")
-    $shaped_3x3_blend(Item.of("modern_industrialization:fire_clay_bricks"), "modern_industrialization:fire_clay_brick", "tfmg:fireclay_ball")
+    $shaped_3x3_blend(Item.of("modern_industrialization:fire_clay_bricks"), "modern_industrialization:fire_clay_brick", "createmetallurgy:refractory_mortar_ball")
     $shaped_3x3_blend(Item.of("minecraft:furnace"), "#c:cobblestones", "#c:cobblestones", "#c:furnace_cavity")
     //$shaped_3x3_blend(Item.of("create:andesite_alloy"), "#c:raw_materials/tin", "#c:clay_balls", "minecraft:andesite")
 
     $.replaceOutput({output: "minecraft:torch"}, "minecraft:torch", "hardcore_torches:unlit_torch")
 
     $.campfireCooking("minecraft:brick", "minecraft:clay_ball", 0.35, 1800)
-    $.campfireCooking("ceramicbucket:ceramic_bucket", "ceramicbucket:unfired_clay_bucket", 0.35, 2400)
+   // $.campfireCooking("ceramicbucket:ceramic_bucket", "ceramicbucket:unfired_clay_bucket", 0.35, 2400)
 
     $.blasting("tfmg:fireproof_brick", "tfmg:fireclay_ball", 0.35, 600)
-
-    $.custom({
-        "type": "charcoal_pit:blooming",
-        "temperature": 900,
-        "cooking_time": 1600,
-        "experience": 0.7,
-        "ingredient": {
-            "tag": "c:crushed_raw_materials/copper"
-        },
-        "result": {
-            "count": 1,
-            "id": "minecraft:copper_ingot"
-        }
-    })
-    $.custom({
-        "type": "charcoal_pit:blooming",
-        "temperature": 500,
-        "cooking_time": 600,
-        "experience": 0.7,
-        "ingredient": {
-            "tag": "c:crushed_raw_materials/tin"
-        },
-        "result": {
-            "count": 1,
-            "id": "chemica:tin_ingot"
-        }
-    })
-    $.custom({
-        "type": "charcoal_pit:alloy_mold",
-        "category": "misc",
-        "ingredients": [{
-            "tag": "c:crushed_raw_materials/copper"
-        }, {
-            "tag": "c:crushed_raw_materials/copper"
-        }, {
-            "tag": "c:crushed_raw_materials/tin"
-        }, {
-            "tag": "c:dusts/andesite"
-        }, {
-            "item": "charcoal_pit:alloy_mold"
-        }],
-        "result": {
-            "item": "create:andesite_alloy"
-        },
-        "count": 4
-    })
 })
 })()
